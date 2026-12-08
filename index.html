@@ -41,6 +41,7 @@
              background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 24px 64px; }
     .slide .thumb.big { margin: 0; }
     .slide .info h3 { font-size: 24px; }
+    .slide .thumb.tall { aspect-ratio: 466 / 586; width: auto; height: 300px; max-width: 100%; margin: 0 auto; object-fit: contain; background: transparent; }
     .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
            background: var(--card); color: var(--accent); font-size: 26px; line-height: 1; cursor: pointer; z-index: 2; }
     .nav.prev { left: 10px; } .nav.next { right: 10px; }
@@ -123,7 +124,7 @@
     <button class="nav prev" aria-label="Previous project">&#8249;</button>
     <div class="track" tabindex="0">
       <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 9: SpiralBug">
-        <div class="media"><img class="thumb big fit" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral"></div>
+        <div class="media"><img class="thumb big tall" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral"></div>
         <div class="info"><span class="tag">Java &middot; Apr 2026</span>
       <h3>SpiralBug</h3>
       <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance.</p>
