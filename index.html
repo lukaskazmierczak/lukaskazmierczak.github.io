@@ -37,10 +37,10 @@
     .stat { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 14px; text-align: center; }
     .stat strong { display: block; font-family: Georgia, serif; font-weight: normal; font-size: 32px; color: var(--accent); line-height: 1.1; }
     .stat span { font-size: 13px; color: var(--muted); }
-    .thumb { width: 100%; height: 140px; object-fit: cover; border-radius: 4px; margin-bottom: 12px; display: block; border: 1px solid var(--line); background: #eee; }
-    .thumb.full { height: auto; object-fit: contain; }
-    .thumb.fit { height: 180px; object-fit: contain; background: #f0f0ea; }
-    .shot { object-fit: contain; object-position: left top; background: #1f2937; }
+    .thumb { width: 100%; aspect-ratio: 2 / 1; height: auto; object-fit: cover; border-radius: 4px; margin-bottom: 12px; display: block; border: 1px solid var(--line); background: #eee; }
+    .thumb.full { aspect-ratio: auto; height: auto; object-fit: contain; }
+    .thumb.fit { object-fit: contain; background: #f0f0ea; }
+    .shot { object-fit: cover; background: #1f2937; }
     .term { background: #1f2937; color: #e5e7eb; font-family: Menlo, Consolas, monospace; font-size: 12.5px; line-height: 1.45; height: 140px; overflow: hidden; border-radius: 4px; padding: 12px; margin: 0 0 12px; white-space: pre; box-sizing: border-box; }
     .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
     .badges img { height: 22px; }
@@ -135,14 +135,14 @@
       <a class="btn" href="run/rock-paper-scissors-java.html">Run demo</a>
     </div>
     <div class="project">
-      <img class="thumb fit" src="images/space-impact.png" alt="Space Impact screenshot">
+      <img class="thumb" src="images/space-impact.png" alt="Space Impact screenshot">
       <span class="tag">JavaScript</span>
       <h3>Space Impact</h3>
       <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
       <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Run demo</a>
     </div>
     <div class="project">
-      <img class="thumb fit" src="images/fruit-zen.png" alt="Fruit Zen screenshot">
+      <img class="thumb" src="images/fruit-zen.png" alt="Fruit Zen screenshot">
       <span class="tag">JavaScript</span>
       <h3>Fruit Zen</h3>
       <p>Slot-machine-style game with randomized fruit, sound effects and replay.</p>
