@@ -6,80 +6,52 @@
   <title>Lukas Kazmierczak | Portfolio</title>
   <meta name="description" content="Lukas Kazmierczak: student researcher and developer. Quantum computing research, programming projects you can run, and a full coding and engineering portfolio.">
   <style>
+    :root {
+      --bg: #f7f7f4; --card: #ffffff; --line: #e2e2da; --text: #1f2933; --muted: #5b6573;
+      --accent: #2f3e8f; --accent-soft: #e8eaf6;
+    }
     body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 60px auto;
-      padding: 0 24px;
-      background: #101827;
-      color: #f5f7fa;
-      line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 940px; margin: 56px auto; padding: 0 24px;
+      background: var(--bg); color: var(--text); line-height: 1.6; font-size: 16px;
     }
-    h1 { font-size: 42px; margin-bottom: 8px; }
-    h2 { color: #80d0c4; margin-top: 48px; }
-    h3 { margin: 0 0 6px; }
-    a { color: #80d0c4; }
-    .tagline { margin: 0; }
-    .muted { color: #aab4c3; }
-    .project {
-      background: #1c293c;
-      border-radius: 12px;
-      padding: 20px;
-      margin: 18px 0;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-    }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; color: var(--text); }
+    h1 { font-size: 40px; margin: 0 0 4px; letter-spacing: -0.5px; }
+    h2 { font-size: 26px; margin: 52px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    h3 { font-size: 19px; margin: 0 0 6px; }
+    a { color: var(--accent); }
+    .tagline { margin: 0; font-size: 18px; }
+    .muted { color: var(--muted); }
+    .project { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 20px; margin: 16px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
     .grid .project { margin: 0; display: flex; flex-direction: column; }
     .grid .project p { flex: 1; }
-    .tag {
-      display: inline-block;
-      font-size: 12px;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: #2a3b54;
-      color: #cfe9e4;
-      margin-bottom: 8px;
-    }
-    .btn {
-      display: inline-block;
-      padding: 8px 16px;
-      background: #80d0c4;
-      color: #101827;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
-      margin: 4px 8px 4px 0;
-    }
-    .btn.secondary { background: transparent; color: #80d0c4; border: 1px solid #80d0c4; }
-    .skills li { margin-bottom: 8px; }
-    footer { margin-top: 56px; font-size: 14px; }
+    .tag { display: block; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; font-weight: 600; }
+    .btn { display: inline-block; padding: 7px 14px; background: var(--accent); color: #fff; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: 600; margin: 4px 8px 4px 0; }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+    footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
     .hero { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
-    .hero h1 { margin: 0 0 4px; }
-    .photo { width: 150px; height: 150px; border-radius: 50%; overflow: hidden; border: 3px solid #80d0c4; flex-shrink: 0; }
-    .photo img { display: block; width: 494px; max-width: none; margin: -86px 0 0 -182px; }
-    .thumb { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; display: block; background: #0b1220; }
-    .term { background: #0b1220; color: #9fe0c9; font-family: Menlo, Consolas, monospace; font-size: 13px; line-height: 1.45; height: 150px; overflow: hidden; border-radius: 8px; padding: 12px; margin: 0 0 12px; white-space: pre; box-sizing: border-box; }
+    .photo { width: 140px; height: 140px; border-radius: 50%; overflow: hidden; border: 1px solid var(--line); flex-shrink: 0; }
+    .photo img { display: block; width: 461px; max-width: none; margin: -80px 0 0 -170px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 36px 0 0; }
+    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 14px; text-align: center; }
+    .stat strong { display: block; font-family: Georgia, serif; font-weight: normal; font-size: 32px; color: var(--accent); line-height: 1.1; }
+    .stat span { font-size: 13px; color: var(--muted); }
+    .thumb { width: 100%; height: 140px; object-fit: cover; border-radius: 4px; margin-bottom: 12px; display: block; border: 1px solid var(--line); background: #eee; }
+    .term { background: #1f2937; color: #e5e7eb; font-family: Menlo, Consolas, monospace; font-size: 12.5px; line-height: 1.45; height: 140px; overflow: hidden; border-radius: 4px; padding: 12px; margin: 0 0 12px; white-space: pre; box-sizing: border-box; }
     .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-    .badges img { height: 24px; }
+    .badges img { height: 22px; }
     .heat-wrap { overflow-x: auto; }
-    .heat { border-collapse: separate; border-spacing: 4px; min-width: 560px; width: 100%; }
-    .heat th { font-size: 13px; color: #aab4c3; font-weight: normal; text-align: center; padding: 4px; }
-    .heat th[scope="row"] { text-align: left; color: #f5f7fa; white-space: nowrap; padding-right: 10px; }
-    .heat td { height: 40px; border-radius: 6px; text-align: center; font-weight: bold; font-size: 14px; background: #162235; }
-    .h0 { background: transparent !important; border: 2px solid #80d0c4; color: #80d0c4; }
-    .h1 { background: rgba(128, 208, 196, 0.28) !important; color: #f5f7fa; }
-    .h2 { background: rgba(128, 208, 196, 0.5) !important; color: #f5f7fa; }
-    .h3 { background: rgba(128, 208, 196, 0.75) !important; color: #101827; }
-    .h4 { background: #80d0c4 !important; color: #101827; }
-    .legend { font-size: 13px; color: #aab4c3; }
-    .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: middle; margin: 0 2px; box-sizing: border-box; }
-    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 36px 0 8px; }
-    .stat { background: #1c293c; border-radius: 12px; padding: 16px; text-align: center; }
-    .stat strong { display: block; font-size: 34px; color: #80d0c4; line-height: 1.1; }
-    .stat span { font-size: 14px; color: #aab4c3; }
+    .heat { border-collapse: separate; border-spacing: 4px; min-width: 520px; width: 100%; }
+    .heat th { font-size: 13px; color: var(--muted); font-weight: normal; text-align: center; padding: 4px; }
+    .heat th[scope="row"] { text-align: left; color: var(--text); white-space: nowrap; padding-right: 10px; }
+    .heat td { height: 36px; border-radius: 4px; background: #efefe9; }
+    .h1 { background: rgba(47, 62, 143, 0.18) !important; }
+    .h2 { background: rgba(47, 62, 143, 0.38) !important; }
+    .h3 { background: rgba(47, 62, 143, 0.62) !important; }
+    .h4 { background: rgba(47, 62, 143, 0.9) !important; }
+    .legend { font-size: 13px; color: var(--muted); }
+    .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: middle; margin: 0 2px; }
   </style>
 </head>
 <body>
@@ -109,10 +81,10 @@
     <span class="tag">Frontier Tech Institute &middot; Summer 2026</span>
     <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
     <p>Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium.</p>
-    <a class="btn" href="https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb">Run it</a>
-    <a class="btn secondary" href="https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view">Read the paper</a>
-    <a class="btn secondary" href="https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view">Watch the presentation</a>
-    <a href="https://github.com/JK2240/GHZ-Generator-Rodrigo-">View shared research repository</a>
+    <a class="btn" href="https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb">Run demo</a>
+    <a class="btn secondary" href="https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view">Read paper</a>
+    <a class="btn secondary" href="https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view">Watch presentation</a>
+    <a href="https://github.com/JK2240/GHZ-Generator-Rodrigo-">View code (shared repository)</a>
   </div>
   <div class="project">
     <span class="tag">AP Research &middot; Grade 11 &middot; In progress</span>
@@ -121,21 +93,21 @@
   </div>
 
   <h2>Featured Coding Projects</h2>
-  <p class="muted">Run them in your browser.</p>
+  <p class="muted">Each project runs in the browser.</p>
   <div class="grid">
     <div class="project">
       <img class="thumb" src="https://github.com/user-attachments/assets/53b2c7a8-270a-4446-899c-20b6b7e0b91d" alt="Space Impact gameplay">
       <span class="tag">JavaScript</span>
       <h3>Space Impact</h3>
       <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
-      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Play</a>
+      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Run demo</a>
     </div>
     <div class="project">
       <img class="thumb" src="https://github.com/user-attachments/assets/e27235fe-f0b4-452a-b028-41bb5f41e3b6" alt="Fruit Zen gameplay">
       <span class="tag">JavaScript</span>
       <h3>Fruit Zen</h3>
       <p>Slot-machine-style game with randomized fruit, sound effects and replay.</p>
-      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Play</a>
+      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Run demo</a>
     </div>
     <div class="project">
       <pre class="term">Give an odd integer:
@@ -146,7 +118,7 @@
       <span class="tag">Java</span>
       <h3>Magic Square Generator</h3>
       <p>Type an odd number; every row, column and diagonal of the square adds up to the same total.</p>
-      <a class="btn" href="run/magic-square.html">Run</a>
+      <a class="btn" href="run/magic-square.html">Run demo</a>
     </div>
     <div class="project">
       <pre class="term">Before:
@@ -158,7 +130,7 @@ bgrgtttttgr</pre>
       <span class="tag">Java</span>
       <h3>Recursive Flood Fill</h3>
       <p>No typing needed. Compare the Before and After grids to see the recursive fill.</p>
-      <a class="btn" href="run/flood-fill.html">Run</a>
+      <a class="btn" href="run/flood-fill.html">Run demo</a>
     </div>
     <div class="project">
       <img class="thumb" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral">
@@ -176,7 +148,7 @@ Demon is attacking!</pre>
       <span class="tag">Java</span>
       <h3>Emoji Battle</h3>
       <p>No typing needed. A wizard and a demon trade attacks over 3 rounds.</p>
-      <a class="btn" href="run/emoji-battle.html">Run</a>
+      <a class="btn" href="run/emoji-battle.html">Run demo</a>
     </div>
     <div class="project">
       <pre class="term">Player 1 choice: Paper
@@ -185,7 +157,7 @@ Player 1 wins!</pre>
       <span class="tag">Java</span>
       <h3>Rock, Paper, Scissors</h3>
       <p>No typing needed. Two computer players face off in a best-of-5 match.</p>
-      <a class="btn" href="run/rock-paper-scissors-java.html">Run</a>
+      <a class="btn" href="run/rock-paper-scissors-java.html">Run demo</a>
     </div>
     <div class="project">
       <pre class="term">What is your name, adventurer? Lukas
@@ -196,7 +168,7 @@ What do you want to do? search</pre>
       <span class="tag">Python</span>
       <h3>Wizard Game</h3>
       <p>Text adventure. Type move on, search, heal or quit; collect gold before your health runs out.</p>
-      <a class="btn" href="run/wizard-game.html">Run</a>
+      <a class="btn" href="run/wizard-game.html">Run demo</a>
     </div>
     <div class="project">
       <pre class="term">Welcome to Rock, Paper, Scissors!
@@ -207,7 +179,7 @@ scissors: ✌️</pre>
       <span class="tag">Python</span>
       <h3>Rock Paper Scissors</h3>
       <p>Play the computer. Type rock, paper or scissors each round.</p>
-      <a class="btn" href="run/rock-paper-scissors-python.html">Run</a>
+      <a class="btn" href="run/rock-paper-scissors-python.html">Run demo</a>
     </div>
   </div>
 
@@ -239,25 +211,25 @@ scissors: ✌️</pre>
       <div class="badges"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt=""></div>
       <h3>Java</h3>
       <p>AP Computer Science A assignments and CodeWizardsHQ Java projects.</p>
-      <a href="https://github.com/lukaskazmierczak/Java">View repository</a>
+      <a href="https://github.com/lukaskazmierczak/Java">View code</a>
     </div>
     <div class="project">
       <div class="badges"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt=""><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt=""><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt=""></div>
       <h3>Interactive Web Development</h3>
       <p>Browser games built with HTML, CSS, JavaScript and jQuery.</p>
-      <a href="https://github.com/lukaskazmierczak/Javascript_Interactive_Web">View repository</a>
+      <a href="https://github.com/lukaskazmierczak/Javascript_Interactive_Web">View code</a>
     </div>
     <div class="project">
       <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt=""><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt=""><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt=""></div>
       <h3>Python &amp; Web Development</h3>
       <p>Python games from the CodeWizardsHQ Level I sequence.</p>
-      <a href="https://github.com/lukaskazmierczak/Python_Web_Dev">View repository</a>
+      <a href="https://github.com/lukaskazmierczak/Python_Web_Dev">View code</a>
     </div>
     <div class="project">
       <img class="thumb" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" alt="Skateboard CAD model render">
       <h3>Onshape CAD: Skateboard</h3>
       <p>3D skateboard model designed in Onshape (STEM Academy).</p>
-      <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View repository</a>
+      <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View code</a>
     </div>
   </div>
 
