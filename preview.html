@@ -58,7 +58,8 @@
     footer { margin-top: 56px; font-size: 14px; }
     .hero { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
     .hero h1 { margin: 0 0 4px; }
-    .photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: top; border: 3px solid #80d0c4; }
+    .photo { width: 150px; height: 150px; border-radius: 50%; overflow: hidden; border: 3px solid #80d0c4; flex-shrink: 0; }
+    .photo img { display: block; width: 494px; max-width: none; margin: -86px 0 0 -182px; }
     .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 36px 0 8px; }
     .stat { background: #1c293c; border-radius: 12px; padding: 16px; text-align: center; }
     .stat strong { display: block; font-size: 34px; color: #80d0c4; line-height: 1.1; }
@@ -67,7 +68,7 @@
 </head>
 <body>
   <header class="hero">
-    <img class="photo" src="https://github.com/user-attachments/assets/18fd3add-057b-425d-a424-b6de1a25963d" alt="Lukas Kazmierczak">
+    <div class="photo"><img src="https://github.com/user-attachments/assets/18fd3add-057b-425d-a424-b6de1a25963d" alt="Lukas Kazmierczak"></div>
     <div>
       <h1>Lukas Kazmierczak</h1>
       <p class="tagline">Student Researcher &amp; Developer</p>
