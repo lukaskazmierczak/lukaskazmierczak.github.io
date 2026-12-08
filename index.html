@@ -38,6 +38,8 @@
     .stat strong { display: block; font-family: Georgia, serif; font-weight: normal; font-size: 32px; color: var(--accent); line-height: 1.1; }
     .stat span { font-size: 13px; color: var(--muted); }
     .thumb { width: 100%; height: 140px; object-fit: cover; border-radius: 4px; margin-bottom: 12px; display: block; border: 1px solid var(--line); background: #eee; }
+    .thumb.full { height: auto; object-fit: contain; }
+    .thumb.fit { height: 180px; object-fit: contain; background: #f0f0ea; }
     .shot { object-fit: contain; object-position: left top; background: #1f2937; }
     .term { background: #1f2937; color: #e5e7eb; font-family: Menlo, Consolas, monospace; font-size: 12.5px; line-height: 1.45; height: 140px; overflow: hidden; border-radius: 4px; padding: 12px; margin: 0 0 12px; white-space: pre; box-sizing: border-box; }
     .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
@@ -78,7 +80,7 @@
 
   <h2>Research</h2>
   <div class="project">
-      <img class="thumb" src="https://github.com/user-attachments/assets/7b048b20-c7b3-40e9-b632-2425c658169c" alt="Research methodology slide from the symposium presentation">
+      <img class="thumb full" src="https://github.com/user-attachments/assets/7b048b20-c7b3-40e9-b632-2425c658169c" alt="Research methodology slide from the symposium presentation">
     <span class="tag">Frontier Tech Institute &middot; Summer 2026</span>
     <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
     <p>Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium.</p>
@@ -97,7 +99,7 @@
   <p class="muted">Each project runs in the browser.</p>
   <div class="grid">
     <div class="project">
-      <img class="thumb" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral">
+      <img class="thumb fit" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral">
       <span class="tag">Java</span>
       <h3>SpiralBug</h3>
       <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance.</p>
@@ -132,14 +134,14 @@
       <a class="btn" href="run/rock-paper-scissors-java.html">Run demo</a>
     </div>
     <div class="project">
-      <img class="thumb" src="https://github.com/user-attachments/assets/53b2c7a8-270a-4446-899c-20b6b7e0b91d" alt="Space Impact gameplay">
+      <img class="thumb fit" src="https://github.com/user-attachments/assets/53b2c7a8-270a-4446-899c-20b6b7e0b91d" alt="Space Impact gameplay">
       <span class="tag">JavaScript</span>
       <h3>Space Impact</h3>
       <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
       <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Run demo</a>
     </div>
     <div class="project">
-      <img class="thumb" src="https://github.com/user-attachments/assets/e27235fe-f0b4-452a-b028-41bb5f41e3b6" alt="Fruit Zen gameplay">
+      <img class="thumb fit" src="https://github.com/user-attachments/assets/e27235fe-f0b4-452a-b028-41bb5f41e3b6" alt="Fruit Zen gameplay">
       <span class="tag">JavaScript</span>
       <h3>Fruit Zen</h3>
       <p>Slot-machine-style game with randomized fruit, sound effects and replay.</p>
@@ -204,7 +206,7 @@
       <a href="https://github.com/lukaskazmierczak/Python_Web_Dev">View code</a>
     </div>
     <div class="project">
-      <img class="thumb" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" alt="Skateboard CAD model render">
+      <img class="thumb fit" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" alt="Skateboard CAD model render">
       <h3>Onshape CAD: Skateboard</h3>
       <p>3D skateboard model designed in Onshape (STEM Academy).</p>
       <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View code</a>
