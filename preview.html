@@ -60,6 +60,10 @@
     .hero h1 { margin: 0 0 4px; }
     .photo { width: 150px; height: 150px; border-radius: 50%; overflow: hidden; border: 3px solid #80d0c4; flex-shrink: 0; }
     .photo img { display: block; width: 494px; max-width: none; margin: -86px 0 0 -182px; }
+    .thumb { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; display: block; background: #0b1220; }
+    .term { background: #0b1220; color: #9fe0c9; font-family: Menlo, Consolas, monospace; font-size: 13px; line-height: 1.45; height: 150px; overflow: hidden; border-radius: 8px; padding: 12px; margin: 0 0 12px; white-space: pre; box-sizing: border-box; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .badges img { height: 24px; }
     .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 36px 0 8px; }
     .stat { background: #1c293c; border-radius: 12px; padding: 16px; text-align: center; }
     .stat strong { display: block; font-size: 34px; color: #80d0c4; line-height: 1.1; }
@@ -89,6 +93,7 @@
 
   <h2>Research</h2>
   <div class="project">
+      <img class="thumb" src="https://github.com/user-attachments/assets/7b048b20-c7b3-40e9-b632-2425c658169c" alt="Research methodology slide from the symposium presentation">
     <span class="tag">Frontier Tech Institute &middot; Summer 2026</span>
     <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
     <p>Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium.</p>
@@ -107,54 +112,86 @@
   <p class="muted">Run them in your browser.</p>
   <div class="grid">
     <div class="project">
+      <img class="thumb" src="https://github.com/user-attachments/assets/53b2c7a8-270a-4446-899c-20b6b7e0b91d" alt="Space Impact gameplay">
       <span class="tag">JavaScript</span>
       <h3>Space Impact</h3>
       <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
       <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Play</a>
     </div>
     <div class="project">
+      <img class="thumb" src="https://github.com/user-attachments/assets/e27235fe-f0b4-452a-b028-41bb5f41e3b6" alt="Fruit Zen gameplay">
       <span class="tag">JavaScript</span>
       <h3>Fruit Zen</h3>
       <p>Slot-machine-style game with randomized fruit, sound effects and replay.</p>
       <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Play</a>
     </div>
     <div class="project">
+      <pre class="term">Give an odd integer:
+&gt; 3
+8 1 6
+3 5 7
+4 9 2</pre>
       <span class="tag">Java</span>
       <h3>Magic Square Generator</h3>
       <p>Type an odd number; every row, column and diagonal of the square adds up to the same total.</p>
       <a class="btn" href="run/magic-square.html">Run</a>
     </div>
     <div class="project">
+      <pre class="term">Before:
+rbbbbbrbggr
+bgrgbbbbbgr
+After flood fill:
+rtttttrtggr
+bgrgtttttgr</pre>
       <span class="tag">Java</span>
       <h3>Recursive Flood Fill</h3>
       <p>No typing needed. Compare the Before and After grids to see the recursive fill.</p>
       <a class="btn" href="run/flood-fill.html">Run</a>
     </div>
     <div class="project">
+      <img class="thumb" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral">
       <span class="tag">Java</span>
       <h3>SpiralBug</h3>
       <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance.</p>
       <a class="btn" href="run/spiralbug.html">See</a>
     </div>
     <div class="project">
+      <pre class="term">Character: -- Wizard -- 🧙
+Character: -- Demon -- 😈
+Location: -- Ireland -- 🇮🇪
+Round 1:
+Demon is attacking!</pre>
       <span class="tag">Java</span>
       <h3>Emoji Battle</h3>
       <p>No typing needed. A wizard and a demon trade attacks over 3 rounds.</p>
       <a class="btn" href="run/emoji-battle.html">Run</a>
     </div>
     <div class="project">
+      <pre class="term">Player 1 choice: Paper
+Player 2 choice: Rock
+Player 1 wins!</pre>
       <span class="tag">Java</span>
       <h3>Rock, Paper, Scissors</h3>
       <p>No typing needed. Two computer players face off in a best-of-5 match.</p>
       <a class="btn" href="run/rock-paper-scissors-java.html">Run</a>
     </div>
     <div class="project">
+      <pre class="term">What is your name, adventurer? Lukas
+Greetings Lukas
+You find yourself in a
+funny creepy kitchen...
+What do you want to do? search</pre>
       <span class="tag">Python</span>
       <h3>Wizard Game</h3>
       <p>Text adventure. Type move on, search, heal or quit; collect gold before your health runs out.</p>
       <a class="btn" href="run/wizard-game.html">Run</a>
     </div>
     <div class="project">
+      <pre class="term">Welcome to Rock, Paper, Scissors!
+Your valid choices are:
+rock: ✊
+paper: ✋
+scissors: ✌️</pre>
       <span class="tag">Python</span>
       <h3>Rock Paper Scissors</h3>
       <p>Play the computer. Type rock, paper or scissors each round.</p>
@@ -177,21 +214,25 @@
   <h2>Code</h2>
   <div class="grid">
     <div class="project">
+      <div class="badges"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt=""></div>
       <h3>Java</h3>
       <p>AP Computer Science A assignments and CodeWizardsHQ Java projects.</p>
       <a href="https://github.com/lukaskazmierczak/Java">View repository</a>
     </div>
     <div class="project">
+      <div class="badges"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt=""><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt=""><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt=""></div>
       <h3>Interactive Web Development</h3>
       <p>Browser games built with HTML, CSS, JavaScript and jQuery.</p>
       <a href="https://github.com/lukaskazmierczak/Javascript_Interactive_Web">View repository</a>
     </div>
     <div class="project">
+      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt=""><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt=""><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt=""></div>
       <h3>Python &amp; Web Development</h3>
       <p>Python games from the CodeWizardsHQ Level I sequence.</p>
       <a href="https://github.com/lukaskazmierczak/Python_Web_Dev">View repository</a>
     </div>
     <div class="project">
+      <img class="thumb" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" alt="Skateboard CAD model render">
       <h3>Onshape CAD: Skateboard</h3>
       <p>3D skateboard model designed in Onshape (STEM Academy).</p>
       <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View repository</a>
