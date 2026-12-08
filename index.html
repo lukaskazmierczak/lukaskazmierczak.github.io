@@ -55,6 +55,10 @@
     .project.side .thumb { flex: 0 0 120px; width: 120px; aspect-ratio: 1 / 1; margin: 0; }
     .project.side .thumb.board { flex: 0 0 170px; width: 170px; aspect-ratio: 1 / 1; height: auto; object-fit: contain; background: #ffffff; }
     .project.side .body { flex: 1; min-width: 0; }
+    .project.research { display: flex; gap: 22px; align-items: flex-start; }
+    .project.research .thumb.primer { flex: 0 0 280px; width: 280px; aspect-ratio: 16 / 9; height: auto; object-fit: cover; margin: 0; }
+    .project.research .body { flex: 1; min-width: 0; }
+    @media (max-width: 700px) { .project.research { flex-direction: column; } .project.research .thumb.primer { width: 100%; flex-basis: auto; } }
     .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 36px 0 0; }
     .stat { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 14px; text-align: center; }
     .stat strong { display: block; font-family: Georgia, serif; font-weight: normal; font-size: 32px; color: var(--accent); line-height: 1.1; }
@@ -102,15 +106,17 @@
   </div>
 
   <h2>Research</h2>
-  <div class="project">
-      <img class="thumb full" src="images/qkd-slides.gif" alt="Slides from the symposium presentation">
-    <span class="tag">Frontier Tech Institute &middot; Aug 2026</span>
-    <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
-    <p>Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium.</p>
-    <a class="btn" href="https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb">Run demo</a>
-    <a class="btn secondary" href="https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view">Read paper</a>
-    <a class="btn secondary" href="https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view">Watch presentation</a>
-    <a href="https://github.com/JK2240/GHZ-Generator-Rodrigo-">View code (shared repository)</a>
+  <div class="project research">
+    <img class="thumb primer" src="images/qkd-slides.gif" alt="Slides from the symposium presentation">
+    <div class="body">
+      <span class="tag">Frontier Tech Institute &middot; Aug 2026</span>
+      <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
+      <p>Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium.</p>
+      <a class="btn" href="https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb">Run demo</a>
+      <a class="btn secondary" href="https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view">Read paper</a>
+      <a class="btn secondary" href="https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view">Watch presentation</a>
+      <a href="https://github.com/JK2240/GHZ-Generator-Rodrigo-">View code (shared repository)</a>
+    </div>
   </div>
   <div class="project">
     <span class="tag">AP Research &middot; Aug 2026 &ndash; present</span>
