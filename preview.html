@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lukas Kazmierczak | Portfolio</title>
+  <meta name="description" content="Lukas Kazmierczak: student researcher and developer. Quantum computing research, programming projects you can run, and a full coding and engineering portfolio.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 24px;
+      background: #101827;
+      color: #f5f7fa;
+      line-height: 1.6;
+    }
+    h1 { font-size: 42px; margin-bottom: 8px; }
+    h2 { color: #80d0c4; margin-top: 48px; }
+    h3 { margin: 0 0 6px; }
+    a { color: #80d0c4; }
+    .tagline { margin: 0; }
+    .muted { color: #aab4c3; }
+    .project {
+      background: #1c293c;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 18px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .grid .project { margin: 0; display: flex; flex-direction: column; }
+    .grid .project p { flex: 1; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #2a3b54;
+      color: #cfe9e4;
+      margin-bottom: 8px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      background: #80d0c4;
+      color: #101827;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      margin: 4px 8px 4px 0;
+    }
+    .btn.secondary { background: transparent; color: #80d0c4; border: 1px solid #80d0c4; }
+    .skills li { margin-bottom: 8px; }
+    footer { margin-top: 56px; font-size: 14px; }
+    .hero { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+    .hero h1 { margin: 0 0 4px; }
+    .photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: top; border: 3px solid #80d0c4; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 36px 0 8px; }
+    .stat { background: #1c293c; border-radius: 12px; padding: 16px; text-align: center; }
+    .stat strong { display: block; font-size: 34px; color: #80d0c4; line-height: 1.1; }
+    .stat span { font-size: 14px; color: #aab4c3; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="photo" src="https://github.com/user-attachments/assets/18fd3add-057b-425d-a424-b6de1a25963d" alt="Lukas Kazmierczak">
+    <div>
+      <h1>Lukas Kazmierczak</h1>
+      <p class="tagline">Student Researcher &amp; Developer</p>
+      <p class="muted" style="margin-top:0">Quantum computing &middot; cybersecurity &middot; software development</p>
+      <p>
+        <a class="btn" href="https://github.com/users/lukaskazmierczak/projects/2/views/5">View full portfolio</a>
+        <a class="btn secondary" href="https://github.com/lukaskazmierczak">GitHub profile</a>
+      </p>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><strong>650</strong><span>hours of programming &amp; quantum computing</span></div>
+    <div class="stat"><strong>9</strong><span>projects you can run</span></div>
+    <div class="stat"><strong>1</strong><span>coauthored research paper</span></div>
+    <div class="stat"><strong>3rd</strong><span>grade: started coding</span></div>
+  </div>
+
+  <h2>Research</h2>
+  <div class="project">
+    <span class="tag">Frontier Tech Institute &middot; Summer 2026</span>
+    <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
+    <p>Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium.</p>
+    <a class="btn" href="https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb">Run it</a>
+    <a class="btn secondary" href="https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view">Read the paper</a>
+    <a class="btn secondary" href="https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view">Watch the presentation</a>
+    <a href="https://github.com/JK2240/GHZ-Generator-Rodrigo-">View shared research repository</a>
+  </div>
+  <div class="project">
+    <span class="tag">AP Research &middot; Grade 11 &middot; In progress</span>
+    <h3>Quantum Error Correction: Steane Code</h3>
+    <p>Studying how physical errors affect logical error rates in the Steane code.</p>
+  </div>
+
+  <h2>Try it</h2>
+  <p class="muted">Run them in your browser.</p>
+  <div class="grid">
+    <div class="project">
+      <span class="tag">JavaScript</span>
+      <h3>Space Impact</h3>
+      <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
+      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Play</a>
+    </div>
+    <div class="project">
+      <span class="tag">JavaScript</span>
+      <h3>Fruit Zen</h3>
+      <p>Slot-machine-style game with randomized fruit, sound effects and replay.</p>
+      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Play</a>
+    </div>
+    <div class="project">
+      <span class="tag">Java &middot; AP CSA</span>
+      <h3>Magic Square Generator</h3>
+      <p>Type an odd number; every row, column and diagonal of the square adds up to the same total.</p>
+      <a class="btn" href="run/magic-square.html">Run</a>
+    </div>
+    <div class="project">
+      <span class="tag">Java &middot; AP CSA</span>
+      <h3>Recursive Flood Fill</h3>
+      <p>No typing needed. Compare the Before and After grids to see the recursive fill.</p>
+      <a class="btn" href="run/flood-fill.html">Run</a>
+    </div>
+    <div class="project">
+      <span class="tag">Java &middot; AP CSA</span>
+      <h3>SpiralBug</h3>
+      <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance.</p>
+      <a class="btn" href="run/spiralbug.html">See it</a>
+    </div>
+    <div class="project">
+      <span class="tag">Java II &middot; CodeWizardsHQ</span>
+      <h3>Emoji Battle</h3>
+      <p>No typing needed. A wizard and a demon trade attacks over 3 rounds.</p>
+      <a class="btn" href="run/emoji-battle.html">Run</a>
+    </div>
+    <div class="project">
+      <span class="tag">Java I &middot; CodeWizardsHQ</span>
+      <h3>Rock, Paper, Scissors</h3>
+      <p>No typing needed. Two computer players face off in a best-of-5 match.</p>
+      <a class="btn" href="run/rock-paper-scissors-java.html">Run</a>
+    </div>
+    <div class="project">
+      <span class="tag">Python</span>
+      <h3>Wizard Game</h3>
+      <p>Text adventure. Type move on, search, heal or quit; collect gold before your health runs out.</p>
+      <a class="btn" href="run/wizard-game.html">Run</a>
+    </div>
+    <div class="project">
+      <span class="tag">Python</span>
+      <h3>Rock Paper Scissors</h3>
+      <p>Play the computer. Type rock, paper or scissors each round.</p>
+      <a class="btn" href="run/rock-paper-scissors-python.html">Run</a>
+    </div>
+  </div>
+
+  <h2>Skills at a glance</h2>
+  <ul class="skills">
+    <li><strong>Quantum computing &amp; research:</strong> quantum circuits, algorithms, hardware/noise and cryptography (FTI) &rarr; collaborative hybrid quantum key distribution research &rarr; AP Research on quantum error correction</li>
+    <li><strong>Java &amp; object-oriented programming:</strong> Java fundamentals &rarr; classes, inheritance and polymorphism &rarr; AP Computer Science A</li>
+    <li><strong>Algorithms &amp; data structures:</strong> sorting, 2D arrays and recursion &rarr; Magic Square and Recursive Flood Fill</li>
+    <li><strong>Web development:</strong> HTML &amp; CSS &rarr; responsive design &rarr; interactive JavaScript &rarr; front-end capstone</li>
+    <li><strong>Python:</strong> Scratch &rarr; Python fundamentals &rarr; functions and data structures &rarr; game capstone</li>
+    <li><strong>AI &amp; machine learning:</strong> introductory AI in games &rarr; guided machine learning labs with scikit-learn</li>
+    <li><strong>Engineering, CAD &amp; hardware:</strong> PC build &rarr; engineering design, Onshape CAD and digital fabrication</li>
+    <li><strong>Teaching &amp; mentoring:</strong> youth coding camp technical mentor (Pi Academy)</li>
+  </ul>
+
+  <h2>Code</h2>
+  <div class="grid">
+    <div class="project">
+      <h3>Java</h3>
+      <p>AP Computer Science A assignments and CodeWizardsHQ Java projects.</p>
+      <a href="https://github.com/lukaskazmierczak/Java">View repository</a>
+    </div>
+    <div class="project">
+      <h3>Interactive Web Development</h3>
+      <p>Browser games built with HTML, CSS, JavaScript and jQuery.</p>
+      <a href="https://github.com/lukaskazmierczak/Javascript_Interactive_Web">View repository</a>
+    </div>
+    <div class="project">
+      <h3>Python &amp; Web Development</h3>
+      <p>Python games from the CodeWizardsHQ Level I sequence.</p>
+      <a href="https://github.com/lukaskazmierczak/Python_Web_Dev">View repository</a>
+    </div>
+    <div class="project">
+      <h3>Onshape CAD: Skateboard</h3>
+      <p>3D skateboard model designed in Onshape (STEM Academy).</p>
+      <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View repository</a>
+    </div>
+  </div>
+
+  <h2>Connect</h2>
+  <p>
+    <a href="https://github.com/lukaskazmierczak">GitHub profile</a> &middot;
+    <a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Coding &amp; Research Journey (full portfolio)</a>
+  </p>
+
+  <footer class="muted">&copy; Lukas Kazmierczak</footer>
+</body>
+</html>
