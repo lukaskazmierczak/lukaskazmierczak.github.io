@@ -103,6 +103,8 @@
     .topics li { margin: 3px 0; }
     .sub { margin: 10px 0 0; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); font-weight: 600; }
     .meta-line { margin: 10px 0 0; font-size: 15px; }
+    .project.research.cert-right { flex-direction: row-reverse; }
+    @media (max-width: 700px) { .project.research.cert-right { flex-direction: column; } }
   </style>
 </head>
 <body>
@@ -128,7 +130,7 @@
   </div>
 
   <h2>Research</h2>
-  <div class="project research">
+  <div class="project research cert-right">
     <a href="images/fti-certificate.jpg"><img class="thumb cert" src="images/fti-certificate.jpg" alt="Certificate of completion from Frontier Technology Institute's summer 2026 quantum research program"></a>
     <div class="body">
       <span class="tag">Frontier Technology Institute (FTI) &middot; Summer 2026 &middot; 100 hours</span>
