@@ -92,6 +92,10 @@
     .tab[aria-selected="true"] .n { background: rgba(255,255,255,0.25); color: #fff; }
     .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .panel .why { margin-bottom: 4px; }
+    .pill { display: inline-block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.4px; padding: 1px 8px; border-radius: 9px; margin-left: 6px; vertical-align: middle; background: var(--accent-soft); color: var(--accent); }
+    .pill.plan { background: transparent; border: 1px dashed var(--accent); outline: none; }
+    .lead { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin-top: 16px; }
+    .lead .project { margin: 0; }
   </style>
 </head>
 <body>
@@ -102,7 +106,7 @@
       <p class="tagline">Student Researcher &amp; Developer</p>
       <p class="muted" style="margin-top:0">Quantum computing &middot; cybersecurity &middot; software development</p>
       <p>
-        <a class="btn" href="https://github.com/users/lukaskazmierczak/projects/2/views/5">View full portfolio</a>
+        <a class="btn" href="https://github.com/users/lukaskazmierczak/projects/2/views/6">View full portfolio</a>
         <a class="btn secondary" href="https://github.com/lukaskazmierczak">GitHub profile</a>
       </p>
     </div>
@@ -130,8 +134,14 @@
     </div>
   </div>
   <div class="project">
+    <span class="tag">Frontier Tech Institute &middot; Jun &ndash; Jul 2026</span>
+    <h3>Quantum Computing: Circuits, Algorithms, Hardware &amp; Cryptography</h3>
+    <p>60-hour course in qubits and circuits, quantum algorithms (Grover's search, VQE), hardware and noise, and quantum cryptography (BB84, E91): the training behind the research above.</p>
+    <a class="btn secondary" href="https://drive.google.com/file/d/1uCrp_z72UKZWdJtXK8f3ryOgt336CRAM/view">View certificate</a>
+  </div>
+  <div class="project">
     <span class="tag">AP Research &middot; Aug 2026 &ndash; present</span>
-    <h3>Quantum Error Correction: Steane Code</h3>
+    <h3>Quantum Error Correction: Steane Code <span class="pill">In progress</span></h3>
     <p>Studying how physical errors affect logical error rates in the Steane code.</p>
   </div>
 
@@ -152,21 +162,21 @@
         <div class="media"><img class="thumb big shot" src="images/java-rolling-dice.png" alt="Sample output of the dice simulation"></div>
         <div class="info"><span class="tag">Java &middot; Nov &ndash; Dec 2025</span>
       <h3>Coin Toss &amp; Dice Simulations</h3>
-      <p>Three simulations: dice totals tallied over many rolls, coin flips counted, and a die rolled until three 2s in a row.</p>
+      <p>Dice totals tallied over many rolls, coin flips counted, and a die rolled until three 2s in a row. Type how many dice, rolls or flips.</p>
       <a class="btn" href="run/coin-toss-dice.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3: Fruit Zen">
         <div class="media"><img class="thumb big" src="images/fruit-zen.png" alt="Fruit Zen screenshot"></div>
         <div class="info"><span class="tag">JavaScript &middot; Aug 2023</span>
       <h3>Fruit Zen</h3>
-      <p>Slot-machine-style game with randomized fruit, sound effects and replay.</p>
-      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Run demo</a></div>
+      <p>Slot-machine-style game: the fruit spins until you stop it, and three matching fruit win. Type a username, then click Stop.</p>
+      <a class="btn" href="run/fruit-zen.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Python Probability Games">
         <div class="media"><img class="thumb big shot" src="images/python-odds-and-evens.png" alt="Sample output of Odds and Evens"></div>
         <div class="info"><span class="tag">Python &middot; Jul 2022</span>
       <h3>Python Probability Games</h3>
-      <p>Odds and Evens, Coin Toss and Fifty To Win: three games built on random numbers, each with a probability twist.</p>
+      <p>Odds and Evens, Coin Toss and Fifty To Win: three games built on random numbers, each with a probability twist. Type your answers in the console.</p>
       <a class="btn" href="run/probability-games.html">Run demo</a></div>
       </div>
     </div>
@@ -185,14 +195,14 @@
         <div class="media"><img class="thumb big shot" src="images/java-flood-fill.png" alt="Sample output of the recursive flood fill"></div>
         <div class="info"><span class="tag">Java &middot; Mar 2026</span>
       <h3>Recursive Flood Fill</h3>
-      <p>No typing needed. Compare the Before and After grids to see the recursive fill.</p>
+      <p>Fills a connected region of a 2D grid recursively and prints the grid before and after. No typing needed.</p>
       <a class="btn" href="run/flood-fill.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Magic Square Generator">
         <div class="media"><img class="thumb big shot" src="images/java-magic-square.png" alt="Sample output of the Magic Square generator"></div>
         <div class="info"><span class="tag">Java &middot; Feb 2026</span>
       <h3>Magic Square Generator</h3>
-      <p>Type an odd number; every row, column and diagonal of the square adds up to the same total.</p>
+      <p>Builds a square where every row, column and diagonal adds up to the same total. Type an odd number such as 5.</p>
       <a class="btn" href="run/magic-square.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Insertion Sort">
@@ -206,7 +216,7 @@
         <div class="media"><img class="thumb big shot" src="images/java-prime-factorization.png" alt="Sample output of the prime factorization program"></div>
         <div class="info"><span class="tag">Java &middot; Oct 2025</span>
       <h3>Prime Factorization &amp; GCD</h3>
-      <p>Factors any whole number into primes and finds the GCD of two numbers, the math behind RSA encryption.</p>
+      <p>Factors a whole number into primes and finds the GCD of two numbers, the math behind RSA encryption. Type a number such as 360.</p>
       <a class="btn" href="run/prime-factorization-gcd.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Hailstone Sequence">
@@ -232,14 +242,14 @@
         <div class="media"><img class="thumb big tall" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral"></div>
         <div class="info"><span class="tag">Java &middot; Mar 2026</span>
       <h3>SpiralBug</h3>
-      <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance.</p>
+      <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance. Watch the recording.</p>
       <a class="btn" href="run/spiralbug.html">Watch</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 6: Emoji Battle">
         <div class="media"><img class="thumb big shot" src="images/java-emoji-battle.png" alt="Sample output of Emoji Battle"></div>
         <div class="info"><span class="tag">Java &middot; Jul 2025</span>
       <h3>Emoji Battle</h3>
-      <p>No typing needed. A wizard and a demon trade attacks over 3 rounds.</p>
+      <p>A wizard and a demon trade attacks over 3 rounds, built with classes, inheritance and an interface. No typing needed.</p>
       <a class="btn" href="run/emoji-battle.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 6: Space Impact">
@@ -247,13 +257,13 @@
         <div class="info"><span class="tag">JavaScript &middot; Oct 2023</span>
       <h3>Space Impact</h3>
       <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
-      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Run demo</a></div>
+      <a class="btn" href="run/space-impact.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 6: Wizard Game">
         <div class="media"><img class="thumb big shot" src="images/python-wizard-game.png" alt="Sample output of the Wizard Game"></div>
         <div class="info"><span class="tag">Python &middot; Feb 2023</span>
       <h3>Wizard Game</h3>
-      <p>Text adventure. Type move on, search, heal or quit; collect gold before your health runs out.</p>
+      <p>Text adventure: collect gold before your health runs out. Type move on, search, heal or quit.</p>
       <a class="btn" href="run/wizard-game.html">Run demo</a></div>
       </div>
       <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 6: Movie Ratings">
@@ -267,7 +277,7 @@
         <div class="media"><img class="thumb big shot" src="images/python-geometry-assistant.png" alt="Sample output of Geometry Assistant"></div>
         <div class="info"><span class="tag">Python &middot; Jul 2022</span>
       <h3>Geometry Assistant</h3>
-      <p>Circle, right-triangle and rectangle measurements, using exact pi and the Pythagorean theorem.</p>
+      <p>Circle, right-triangle and rectangle measurements, using exact pi and the Pythagorean theorem. Type the measurements.</p>
       <a class="btn" href="run/geometry-assistant.html">Run demo</a></div>
       </div>
     </div>
@@ -346,26 +356,51 @@
   <p class="legend">
     Less <span class="sw h1"></span><span class="sw h2"></span><span class="sw h3"></span><span class="sw h4"></span> More &nbsp;&nbsp; <span class="sw plan"></span> Planned
   </p>
-  <p><a href="https://github.com/users/lukaskazmierczak/projects/2/views/6">Projects by research foundation &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Full skills progression &rarr;</a></p>
+  <p><a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Full skills progression &rarr;</a></p>
+
+  <h2>Leadership &amp; Upcoming</h2>
+  <div class="lead">
+    <div class="project">
+      <span class="tag">Pi Academy &middot; Oct 2026 &ndash; present</span>
+      <h3>Youth Coding Camp Technical Mentor</h3>
+      <p>Volunteer mentor supporting young students at a coding camp; 12 volunteer hours so far.</p>
+    </div>
+    <div class="project">
+      <span class="tag">USA Computing Olympiad &middot; Jan 2027</span>
+      <h3>USACO Bronze <span class="pill plan">Planned</span></h3>
+      <p>Competing in the Bronze division: timed algorithm problems graded on correctness and on running within time limits.</p>
+    </div>
+    <div class="project">
+      <span class="tag">Starting Jan 2027</span>
+      <h3>Coding Club Mentor <span class="pill plan">Planned</span></h3>
+      <p>Mentoring fellow students in a coding club.</p>
+    </div>
+  </div>
 
   <h2>Code</h2>
   <div class="grid">
     <div class="project">
-      <div class="badges"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt=""></div>
+      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"><img src="https://img.shields.io/badge/Cirq-%232f3e8f.svg?style=for-the-badge" alt="Cirq"></div>
+      <h3>Quantum Research</h3>
+      <p>Team code for hybrid quantum key distribution (B92 and GHZ states) in Cirq, with noise models and a runnable Colab notebook.</p>
+      <a href="https://github.com/lukaskazmierczak/GHZ-Generator-Rodrigo-">View code</a>
+    </div>
+    <div class="project">
+      <div class="badges"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"></div>
       <h3>Java</h3>
       <p>AP Computer Science A assignments and CodeWizardsHQ Java projects.</p>
       <a href="https://github.com/lukaskazmierczak/Java">View code</a>
     </div>
     <div class="project">
-      <div class="badges"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt=""><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt=""><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt=""></div>
+      <div class="badges"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></div>
       <h3>Interactive Web Development</h3>
       <p>Browser games built with HTML, CSS, JavaScript and jQuery.</p>
       <a href="https://github.com/lukaskazmierczak/Javascript_Interactive_Web">View code</a>
     </div>
     <div class="project">
-      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt=""><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt=""><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt=""></div>
+      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></div>
       <h3>Python &amp; Web Development</h3>
-      <p>Python games from the CodeWizardsHQ Level I sequence.</p>
+      <p>Python games and programs from the CodeWizardsHQ Level I sequence.</p>
       <a href="https://github.com/lukaskazmierczak/Python_Web_Dev">View code</a>
     </div>
     <div class="project side">
@@ -374,7 +409,7 @@
         <div class="badges"><img src="https://img.shields.io/badge/onshape-%230074BE.svg?style=for-the-badge" alt="Onshape"><img src="https://img.shields.io/badge/3D%20Modeling-%235B6573.svg?style=for-the-badge" alt="3D Modeling"></div>
         <h3>3D Models</h3>
         <p>CAD models made in Onshape.</p>
-        <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View code</a>
+        <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View models</a>
       </div>
     </div>
   </div>
@@ -382,9 +417,9 @@
   <h2>Connect</h2>
   <p>
     <a href="https://github.com/lukaskazmierczak">GitHub profile</a> &middot;
-    <a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Coding &amp; Research Journey (full portfolio)</a>
+    <a href="https://github.com/users/lukaskazmierczak/projects/2/views/6">Coding &amp; Research Journey (full portfolio)</a>
   </p>
 
-  <footer class="muted">&copy; Lukas Kazmierczak</footer>
+  <footer class="muted">&copy; 2026 Lukas Kazmierczak</footer>
 </body>
 </html>
