@@ -76,6 +76,9 @@
     .heat th { font-size: 13px; color: var(--muted); font-weight: normal; text-align: center; padding: 4px; }
     .heat th[scope="row"] { text-align: left; color: var(--text); white-space: nowrap; padding-right: 10px; }
     .heat td { height: 36px; border-radius: 4px; background: #efefe9; }
+    .heat td[data-tip] { cursor: pointer; }
+    .heat td.sel, .heat td[data-tip]:focus { outline: 2px solid var(--text); outline-offset: 1px; }
+    .heat-detail { min-height: 1.6em; margin: 8px 0 0; font-size: 15px; }
     .h1 { background: rgba(47, 62, 143, 0.18) !important; }
     .h2 { background: rgba(47, 62, 143, 0.38) !important; }
     .h3 { background: rgba(47, 62, 143, 0.62) !important; }
@@ -347,23 +350,24 @@
   <p style="margin-top:24px"><a class="btn secondary" href="https://github.com/users/lukaskazmierczak/projects/2/views/6">See all my projects by skill</a></p>
 
   <h2>Skills Journey</h2>
-  <p class="muted">How much coursework and project work I've done in each skill, year by year. The skills that matter most for quantum research are at the top. Darker means more. Hover over a square to see what I did.</p>
+  <p class="muted">How much coursework and project work I've done in each skill, year by year. The skills that matter most for quantum research are at the top. Darker means more. Hover over or tap a colored square to see what I did.</p>
   <div class="heat-wrap">
     <table class="heat">
       <thead><tr><th></th><th scope="col">Gr 6</th><th scope="col">Gr 7</th><th scope="col">Gr 8</th><th scope="col">Gr 9</th><th scope="col">Gr 10</th><th scope="col">Gr 11</th><th scope="col">Gr 12</th></tr></thead>
       <tbody>
-      <tr><th scope="row">Quantum Computing &amp; Research</th><td></td><td></td><td></td><td></td><td></td><td class="h4" title="Quantum Computing &amp; Research · Gr 11 · Quantum computing course, QKD research, Steane code research"></td><td></td></tr>
-      <tr><th scope="row">Math &amp; Physics</th><td class="h1" title="Math &amp; Physics · Gr 6 · 6th-grade math"></td><td class="h1" title="Math &amp; Physics · Gr 7 · Pre-algebra"></td><td class="h2" title="Math &amp; Physics · Gr 8 · Algebra"></td><td class="h3" title="Math &amp; Physics · Gr 9 · Geometry and Algebra II"></td><td class="h3" title="Math &amp; Physics · Gr 10 · Precalculus and physics (one semester)"></td><td class="h3" title="Math &amp; Physics · Gr 11 · AP Calculus BC (in progress)"></td><td class="plan" title="Math &amp; Physics · Gr 12 · Linear Algebra and Multivariable Calculus (college classes), and AP Physics (Mechanics), planned"></td></tr>
-      <tr><th scope="row">Probability &amp; Simulation</th><td></td><td class="h2" title="Probability &amp; Simulation · Gr 7 · Fifty To Win, Coin Toss, Odds and Evens"></td><td class="h1" title="Probability &amp; Simulation · Gr 8 · Fruit Zen"></td><td></td><td class="h2" title="Probability &amp; Simulation · Gr 10 · Coin Toss &amp; Dice Simulations"></td><td></td><td class="plan" title="Probability &amp; Simulation · Gr 12 · AP Statistics, planned"></td></tr>
-      <tr><th scope="row">Algorithms &amp; Number Theory</th><td></td><td></td><td></td><td></td><td class="h3" title="Algorithms &amp; Number Theory · Gr 10 · Sorting, recursion, 2D arrays, prime factorization, Hailstone"></td><td class="plan" title="Algorithms &amp; Number Theory · Gr 11 · USACO Bronze, planned Jan 2027"></td><td></td></tr>
-      <tr><th scope="row">Programming Foundations</th><td class="h1" title="Programming Foundations · Gr 6 · Python fundamentals (end of the year)"></td><td class="h3" title="Programming Foundations · Gr 7 · Python, HTML/CSS and JavaScript courses"></td><td class="h2" title="Programming Foundations · Gr 8 · JavaScript web courses"></td><td></td><td class="h4" title="Programming Foundations · Gr 10 · AP Computer Science A and Java courses"></td><td></td><td class="plan" title="Programming Foundations · Gr 12 · college programming class in C++, planned"></td></tr>
-      <tr><th scope="row">Research &amp; Communication</th><td></td><td></td><td></td><td></td><td class="h2" title="Research &amp; Communication · Gr 10 · AP Seminar (AP exam score 5)"></td><td class="h3" title="Research &amp; Communication · Gr 11 · FTI research paper, symposium presentation and AP Research (in progress)"></td><td></td></tr>
-      <tr><th scope="row">Mentoring</th><td></td><td></td><td></td><td></td><td></td><td class="plan" title="Mentoring · Gr 11 · youth coding camp volunteer (Dec 2026), planned"></td><td></td></tr>
-      <tr><th scope="row">AI &amp; Machine Learning</th><td></td><td class="h2" title="AI &amp; Machine Learning · Gr 7 · Game AI with JavaScript, machine learning with scikit-learn"></td><td></td><td></td><td></td><td></td><td></td></tr>
-      <tr><th scope="row">Engineering &amp; Hardware</th><td class="h1" title="Engineering &amp; Hardware · Gr 6 · PC hardware selection and assembly (by 6th grade, estimated)"></td><td></td><td></td><td class="h3" title="Engineering &amp; Hardware · Gr 9 · Engineering design, CAD and digital fabrication"></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Quantum Computing &amp; Research</th><td></td><td></td><td></td><td></td><td></td><td class="h4" tabindex="0" data-tip="Quantum Computing &amp; Research · Gr 11 · Quantum computing course, QKD research, Steane code research"></td><td></td></tr>
+      <tr><th scope="row">Math &amp; Physics</th><td class="h1" tabindex="0" data-tip="Math &amp; Physics · Gr 6 · 6th-grade math"></td><td class="h1" tabindex="0" data-tip="Math &amp; Physics · Gr 7 · Pre-algebra"></td><td class="h2" tabindex="0" data-tip="Math &amp; Physics · Gr 8 · Algebra"></td><td class="h3" tabindex="0" data-tip="Math &amp; Physics · Gr 9 · Geometry and Algebra II"></td><td class="h3" tabindex="0" data-tip="Math &amp; Physics · Gr 10 · Precalculus and physics (one semester)"></td><td class="h3" tabindex="0" data-tip="Math &amp; Physics · Gr 11 · AP Calculus BC (in progress)"></td><td class="plan" tabindex="0" data-tip="Math &amp; Physics · Gr 12 · Linear Algebra and Multivariable Calculus (college classes), and AP Physics (Mechanics), planned"></td></tr>
+      <tr><th scope="row">Probability &amp; Simulation</th><td></td><td class="h2" tabindex="0" data-tip="Probability &amp; Simulation · Gr 7 · Fifty To Win, Coin Toss, Odds and Evens"></td><td class="h1" tabindex="0" data-tip="Probability &amp; Simulation · Gr 8 · Fruit Zen"></td><td></td><td class="h2" tabindex="0" data-tip="Probability &amp; Simulation · Gr 10 · Coin Toss &amp; Dice Simulations"></td><td></td><td class="plan" tabindex="0" data-tip="Probability &amp; Simulation · Gr 12 · AP Statistics, planned"></td></tr>
+      <tr><th scope="row">Algorithms &amp; Number Theory</th><td></td><td></td><td></td><td></td><td class="h3" tabindex="0" data-tip="Algorithms &amp; Number Theory · Gr 10 · Sorting, recursion, 2D arrays, prime factorization, Hailstone"></td><td class="plan" tabindex="0" data-tip="Algorithms &amp; Number Theory · Gr 11 · USACO Bronze, planned Jan 2027"></td><td></td></tr>
+      <tr><th scope="row">Programming Foundations</th><td class="h1" tabindex="0" data-tip="Programming Foundations · Gr 6 · Python fundamentals (end of the year)"></td><td class="h3" tabindex="0" data-tip="Programming Foundations · Gr 7 · Python, HTML/CSS and JavaScript courses"></td><td class="h2" tabindex="0" data-tip="Programming Foundations · Gr 8 · JavaScript web courses"></td><td></td><td class="h4" tabindex="0" data-tip="Programming Foundations · Gr 10 · AP Computer Science A and Java courses"></td><td></td><td class="plan" tabindex="0" data-tip="Programming Foundations · Gr 12 · college programming class in C++, planned"></td></tr>
+      <tr><th scope="row">Research &amp; Communication</th><td></td><td></td><td></td><td></td><td class="h2" tabindex="0" data-tip="Research &amp; Communication · Gr 10 · AP Seminar (AP exam score 5)"></td><td class="h3" tabindex="0" data-tip="Research &amp; Communication · Gr 11 · FTI research paper, symposium presentation and AP Research (in progress)"></td><td></td></tr>
+      <tr><th scope="row">Mentoring</th><td></td><td></td><td></td><td></td><td></td><td class="plan" tabindex="0" data-tip="Mentoring · Gr 11 · youth coding camp volunteer (Dec 2026), planned"></td><td></td></tr>
+      <tr><th scope="row">AI &amp; Machine Learning</th><td></td><td class="h2" tabindex="0" data-tip="AI &amp; Machine Learning · Gr 7 · Game AI with JavaScript, machine learning with scikit-learn"></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Engineering &amp; Hardware</th><td class="h1" tabindex="0" data-tip="Engineering &amp; Hardware · Gr 6 · PC hardware selection and assembly (by 6th grade, estimated)"></td><td></td><td></td><td class="h3" tabindex="0" data-tip="Engineering &amp; Hardware · Gr 9 · Engineering design, CAD and digital fabrication"></td><td></td><td></td><td></td></tr>
       </tbody>
     </table>
   </div>
+  <p class="heat-detail" id="heat-detail" aria-live="polite">Hover over or tap a colored square.</p>
   <p class="legend">
     Less <span class="sw h1"></span><span class="sw h2"></span><span class="sw h3"></span><span class="sw h4"></span> More &nbsp;&nbsp; <span class="sw plan"></span> Planned
   </p>
@@ -490,6 +494,21 @@
         if (e.key === 'ArrowLeft') { e.preventDefault(); select(tabs[(i - 1 + tabs.length) % tabs.length], true); }
       });
     });
+  })();
+  (function () {
+    try {
+      var out = document.getElementById('heat-detail');
+      var cells = Array.prototype.slice.call(document.querySelectorAll('.heat td[data-tip]'));
+      function show(td) {
+        cells.forEach(function (c) { c.classList.toggle('sel', c === td); });
+        out.textContent = td.getAttribute('data-tip');
+      }
+      cells.forEach(function (td) {
+        td.addEventListener('mouseenter', function () { show(td); });
+        td.addEventListener('focus', function () { show(td); });
+        td.addEventListener('click', function () { show(td); });
+      });
+    } catch (e) {}
   })();
   </script>
 </body>
