@@ -83,6 +83,8 @@
     .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: middle; margin: 0 2px; }
     .group-title { font-size: 21px; margin: 34px 0 2px; }
     .why { font-size: 14.5px; color: var(--muted); font-style: italic; margin: 0; }
+    .plan { outline: 2px dashed var(--accent); outline-offset: -4px; }
+    .sw.plan { background: transparent; outline-offset: -2px; }
   </style>
 </head>
 <body>
@@ -311,25 +313,25 @@
   </script>
 
   <h2>Skills journey</h2>
-  <p class="muted">Time spent on each skill, by school year. Darker = more time.</p>
+  <p class="muted">How much coursework and project work went into each skill, by school year, building toward quantum research. Darker = more. Hover over a square for details.</p>
   <div class="heat-wrap">
     <table class="heat">
       <thead><tr><th></th><th scope="col">Gr 3–6</th><th scope="col">Gr 7</th><th scope="col">Gr 8</th><th scope="col">Gr 9</th><th scope="col">Gr 10</th><th scope="col">Gr 11</th></tr></thead>
       <tbody>
-      <tr><th scope="row">Python</th><td class="h2" title="Python, Gr 3–6"></td><td class="h2" title="Python, Gr 7"></td><td></td><td></td><td></td><td></td></tr>
-      <tr><th scope="row">JavaScript/CSS/HTML</th><td></td><td class="h2" title="JavaScript/CSS/HTML, Gr 7"></td><td class="h2" title="JavaScript/CSS/HTML, Gr 8"></td><td></td><td></td><td></td></tr>
-      <tr><th scope="row">Java</th><td></td><td></td><td></td><td></td><td class="h4" title="Java, Gr 10"></td><td></td></tr>
-      <tr><th scope="row">Algorithms &amp; AI</th><td></td><td class="h2" title="Algorithms & AI, Gr 7"></td><td></td><td></td><td class="h2" title="Algorithms & AI, Gr 10 (estimated)"></td><td></td></tr>
-      <tr><th scope="row">Engineering</th><td class="h1" title="Engineering, Gr 3–6 (estimated)"></td><td></td><td></td><td class="h3" title="Engineering, Gr 9"></td><td></td><td></td></tr>
-      <tr><th scope="row">Quantum</th><td></td><td></td><td></td><td></td><td></td><td class="h4" title="Quantum, Gr 11"></td></tr>
-      <tr><th scope="row">Mentoring</th><td></td><td></td><td></td><td></td><td></td><td class="h1" title="Mentoring, Gr 11"></td></tr>
+      <tr><th scope="row">Programming Foundations</th><td class="h2" title="Programming Foundations, Gr 3–6: Scratch and Python"></td><td class="h3" title="Programming Foundations, Gr 7: Python, HTML/CSS and JavaScript courses"></td><td class="h2" title="Programming Foundations, Gr 8: JavaScript web courses"></td><td></td><td class="h4" title="Programming Foundations, Gr 10: AP Computer Science A and Java courses"></td><td></td></tr>
+      <tr><th scope="row">Probability &amp; Simulation</th><td></td><td class="h2" title="Probability &amp; Simulation, Gr 7: Fifty To Win, Coin Toss, Odds and Evens"></td><td class="h1" title="Probability &amp; Simulation, Gr 8: Fruit Zen"></td><td></td><td class="h2" title="Probability &amp; Simulation, Gr 10: Coin Toss &amp; Dice, Die Simulator"></td><td></td></tr>
+      <tr><th scope="row">Algorithms &amp; Number Theory</th><td></td><td></td><td></td><td></td><td class="h3" title="Algorithms &amp; Number Theory, Gr 10: Sorting, recursion, 2D arrays, prime factorization, Hailstone"></td><td class="plan" title="Algorithms &amp; Number Theory, Gr 11: USACO Bronze, planned Jan 2027"></td></tr>
+      <tr><th scope="row">AI &amp; Machine Learning</th><td></td><td class="h2" title="AI &amp; Machine Learning, Gr 7: Game AI with JavaScript, machine learning with scikit-learn"></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Engineering &amp; Hardware</th><td class="h1" title="Engineering &amp; Hardware, Gr 3–6: PC hardware (estimated)"></td><td></td><td></td><td class="h3" title="Engineering &amp; Hardware, Gr 9: Engineering design, CAD and digital fabrication"></td><td></td><td></td></tr>
+      <tr><th scope="row">Quantum Computing &amp; Research</th><td></td><td></td><td></td><td></td><td></td><td class="h4" title="Quantum Computing &amp; Research, Gr 11: Quantum computing course, QKD research, Steane code research"></td></tr>
+      <tr><th scope="row">Mentoring</th><td></td><td></td><td></td><td></td><td></td><td class="h1 plan" title="Mentoring, Gr 11: Youth coding camp mentor; Coding Club planned Jan 2027"></td></tr>
       </tbody>
     </table>
   </div>
   <p class="legend">
-    Less <span class="sw h1"></span><span class="sw h2"></span><span class="sw h3"></span><span class="sw h4"></span> More
+    Less <span class="sw h1"></span><span class="sw h2"></span><span class="sw h3"></span><span class="sw h4"></span> More &nbsp;&nbsp; <span class="sw plan"></span> Planned
   </p>
-  <p><a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">View the full skills progression &rarr;</a></p>
+  <p><a href="https://github.com/users/lukaskazmierczak/projects/2/views/6">Projects by research foundation &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Full skills progression &rarr;</a></p>
 
   <h2>Code</h2>
   <div class="grid">
