@@ -99,6 +99,8 @@
     .slide .badges { margin: 2px 0 8px; }
     .project.research .thumb.cert { flex: 0 0 200px; width: 200px; aspect-ratio: auto; height: auto; object-fit: contain; margin: 0; background: #fff; }
     @media (max-width: 700px) { .project.research .thumb.cert { width: 100%; max-width: 360px; } }
+    .topics { margin: 4px 0 0; padding-left: 18px; font-size: 15px; }
+    .topics li { margin: 3px 0; }
   </style>
 </head>
 <body>
@@ -127,9 +129,9 @@
   <div class="project research">
     <img class="thumb primer" src="images/qkd-slides.gif" alt="Slides from the symposium presentation">
     <div class="body">
-      <span class="tag">Frontier Tech Institute &middot; Aug 2026</span>
+      <span class="tag">Frontier Technology Institute (FTI) &middot; Jul &ndash; Aug 2026</span>
       <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
-      <p>Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium.</p>
+      <p>Part of FTI's five-week High School Quantum Research Program, in collaboration with Columbia Engineering. Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium on Aug 7, 2026.</p>
       <a class="btn" href="https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb">Run demo</a>
       <a class="btn secondary" href="https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view">Read paper</a>
       <a class="btn secondary" href="https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view">Watch presentation</a>
@@ -139,9 +141,15 @@
   <div class="project research">
     <a href="images/fti-certificate.jpg"><img class="thumb cert" src="images/fti-certificate.jpg" alt="Certificate of completion, Frontier Technology Institute 2026 High School Quantum Research Program"></a>
     <div class="body">
-      <span class="tag">Frontier Tech Institute &middot; Jun &ndash; Jul 2026</span>
+      <span class="tag">FTI &middot; Jun &ndash; Jul 2026</span>
       <h3>Quantum Computing: Circuits, Algorithms, Hardware &amp; Cryptography</h3>
-      <p>60-hour course in qubits and circuits, quantum algorithms (Grover's search, VQE), hardware and noise, and quantum cryptography (BB84, E91): the training behind the research above.</p>
+      <p>60 hours of classes and labs in the same program, the training behind the research above:</p>
+      <ul class="topics">
+        <li><strong>Foundations of Quantum Computing:</strong> qubits, measurement, bases, ket notation, circuits, Cirq</li>
+        <li><strong>Quantum Algorithms &amp; Computational Complexity:</strong> search complexity, Grover's search, VQE, circuit mathematics</li>
+        <li><strong>Quantum Hardware &amp; Noise Modeling:</strong> hardware concepts, superconducting qubits, noise models</li>
+        <li><strong>Quantum Cryptography &amp; Cybersecurity:</strong> BB84, E91, entanglement, quantum networks, post-quantum cryptography</li>
+      </ul>
     </div>
   </div>
   <div class="project">
@@ -341,7 +349,7 @@
     <div class="track" tabindex="0">
       <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Quantum Research">
         <div class="media"><img class="thumb big fit" src="images/qkd-slides.gif" alt="Slides from the QKD research presentation"></div>
-        <div class="info"><span class="tag">Frontier Tech Institute &middot; 2026</span>
+        <div class="info"><span class="tag">FTI &middot; 2026</span>
       <h3>Quantum Research</h3>
       <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"><img src="https://img.shields.io/badge/Cirq-%232f3e8f.svg?style=for-the-badge" alt="Cirq"></div>
       <p>Team code for hybrid quantum key distribution (B92 and GHZ states) in Cirq, with noise models and a runnable Colab notebook.</p>
