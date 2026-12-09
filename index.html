@@ -96,6 +96,7 @@
     .pill.plan { background: transparent; border: 1px dashed var(--accent); outline: none; }
     .lead { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin-top: 16px; }
     .lead .project { margin: 0; }
+    .slide .badges { margin: 2px 0 8px; }
   </style>
 </head>
 <body>
@@ -287,6 +288,106 @@
   </div>
   </div>
   <p style="margin-top:24px"><a class="btn secondary" href="https://github.com/users/lukaskazmierczak/projects/2/views/6">See every project by skill group</a></p>
+
+  <h2>Skills journey</h2>
+  <p class="muted">How much coursework and project work went into each skill, by school year, building toward quantum research. Darker = more. Hover over a square for details.</p>
+  <div class="heat-wrap">
+    <table class="heat">
+      <thead><tr><th></th><th scope="col">Gr 3–6</th><th scope="col">Gr 7</th><th scope="col">Gr 8</th><th scope="col">Gr 9</th><th scope="col">Gr 10</th><th scope="col">Gr 11</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">Programming Foundations</th><td class="h1" title="Programming Foundations, Gr 3–6: Python fundamentals (end of 6th grade)"></td><td class="h3" title="Programming Foundations, Gr 7: Python, HTML/CSS and JavaScript courses"></td><td class="h2" title="Programming Foundations, Gr 8: JavaScript web courses"></td><td></td><td class="h4" title="Programming Foundations, Gr 10: AP Computer Science A and Java courses"></td><td></td></tr>
+      <tr><th scope="row">Probability &amp; Simulation</th><td></td><td class="h2" title="Probability &amp; Simulation, Gr 7: Fifty To Win, Coin Toss, Odds and Evens"></td><td class="h1" title="Probability &amp; Simulation, Gr 8: Fruit Zen"></td><td></td><td class="h2" title="Probability &amp; Simulation, Gr 10: Coin Toss &amp; Dice Simulations"></td><td></td></tr>
+      <tr><th scope="row">Algorithms &amp; Number Theory</th><td></td><td></td><td></td><td></td><td class="h3" title="Algorithms &amp; Number Theory, Gr 10: Sorting, recursion, 2D arrays, prime factorization, Hailstone"></td><td class="plan" title="Algorithms &amp; Number Theory, Gr 11: USACO Bronze, planned Jan 2027"></td></tr>
+      <tr><th scope="row">AI &amp; Machine Learning</th><td></td><td class="h2" title="AI &amp; Machine Learning, Gr 7: Game AI with JavaScript, machine learning with scikit-learn"></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Engineering &amp; Hardware</th><td class="h1" title="Engineering &amp; Hardware, Gr 3–6: PC hardware (estimated)"></td><td></td><td></td><td class="h3" title="Engineering &amp; Hardware, Gr 9: Engineering design, CAD and digital fabrication"></td><td></td><td></td></tr>
+      <tr><th scope="row">Quantum Computing &amp; Research</th><td></td><td></td><td></td><td></td><td></td><td class="h4" title="Quantum Computing &amp; Research, Gr 11: Quantum computing course, QKD research, Steane code research"></td></tr>
+      <tr><th scope="row">Mentoring</th><td></td><td></td><td></td><td></td><td></td><td class="h1 plan" title="Mentoring, Gr 11: Youth coding camp mentor; Coding Club planned Jan 2027"></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">
+    Less <span class="sw h1"></span><span class="sw h2"></span><span class="sw h3"></span><span class="sw h4"></span> More &nbsp;&nbsp; <span class="sw plan"></span> Planned
+  </p>
+  <p><a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Full skills progression &rarr;</a></p>
+
+  <h2>Leadership &amp; Upcoming</h2>
+  <div class="lead">
+    <div class="project">
+      <span class="tag">Pi Academy &middot; Oct 2026 &ndash; present</span>
+      <h3>Youth Coding Camp Technical Mentor</h3>
+      <p>Volunteer mentor supporting young students at a coding camp; 12 volunteer hours so far.</p>
+    </div>
+    <div class="project">
+      <span class="tag">USA Computing Olympiad &middot; Jan 2027</span>
+      <h3>USACO Bronze <span class="pill plan">Planned</span></h3>
+      <p>Competing in the Bronze division: timed algorithm problems graded on correctness and on running within time limits.</p>
+    </div>
+    <div class="project">
+      <span class="tag">Forest Hills Central High School &middot; Starting Jan 2027</span>
+      <h3>Coding Club Mentor <span class="pill plan">Planned</span></h3>
+      <p>Mentoring fellow students in the school coding club.</p>
+    </div>
+  </div>
+
+  <h2>Code</h2>
+  <p class="muted">Each repository holds the code behind the projects above. Use the arrows to flip through.</p>
+  <div class="flipbox">
+  <div class="flip" aria-roledescription="carousel" aria-label="Code repositories">
+    <button class="nav prev" aria-label="Previous repository">&#8249;</button>
+    <div class="track" tabindex="0">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Quantum Research">
+        <div class="media"><img class="thumb big fit" src="images/qkd-slides.gif" alt="Slides from the QKD research presentation"></div>
+        <div class="info"><span class="tag">Frontier Tech Institute &middot; 2026</span>
+      <h3>Quantum Research</h3>
+      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"><img src="https://img.shields.io/badge/Cirq-%232f3e8f.svg?style=for-the-badge" alt="Cirq"></div>
+      <p>Team code for hybrid quantum key distribution (B92 and GHZ states) in Cirq, with noise models and a runnable Colab notebook.</p>
+      <a class="btn" href="https://github.com/lukaskazmierczak/GHZ-Generator-Rodrigo-">View code</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Java">
+        <div class="media"><img class="thumb big shot" src="images/java-prime-factorization.png" alt="Sample output of the prime factorization program"></div>
+        <div class="info"><span class="tag">AP CSA &amp; CodeWizardsHQ &middot; 2025 &ndash; 2026</span>
+      <h3>Java</h3>
+      <div class="badges"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"></div>
+      <p>AP Computer Science A assignments and CodeWizardsHQ Java projects, from first programs to recursion, sorting and object-oriented design.</p>
+      <a class="btn" href="https://github.com/lukaskazmierczak/Java">View code</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5: 3D Models">
+        <div class="media"><img class="thumb big fit" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" alt="Skateboard CAD model rotating in Onshape"></div>
+        <div class="info"><span class="tag">Intro to Engineering &middot; 2025</span>
+      <h3>3D Models</h3>
+      <div class="badges"><img src="https://img.shields.io/badge/onshape-%230074BE.svg?style=for-the-badge" alt="Onshape"><img src="https://img.shields.io/badge/3D%20Modeling-%235B6573.svg?style=for-the-badge" alt="3D Modeling"></div>
+      <p>CAD models made in Onshape, including a skateboard designed and assembled from individual parts.</p>
+      <a class="btn" href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View models</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Interactive Web Development">
+        <div class="media"><img class="thumb big" src="images/space-impact.png" alt="Space Impact screenshot"></div>
+        <div class="info"><span class="tag">CodeWizardsHQ Level II &middot; 2023 &ndash; 2024</span>
+      <h3>Interactive Web Development</h3>
+      <div class="badges"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></div>
+      <p>Browser games and web pages built with HTML, CSS, JavaScript and jQuery, including Space Impact and Fruit Zen.</p>
+      <a class="btn" href="https://github.com/lukaskazmierczak/Javascript_Interactive_Web">View code</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Python &amp; Web Development">
+        <div class="media"><img class="thumb big shot" src="images/python-wizard-game.png" alt="Sample output of the Wizard Game"></div>
+        <div class="info"><span class="tag">CodeWizardsHQ Level I &middot; 2022 &ndash; 2023</span>
+      <h3>Python &amp; Web Development</h3>
+      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></div>
+      <p>Python games and programs from the CodeWizardsHQ Level I sequence, from probability games to the Wizard Game capstone.</p>
+      <a class="btn" href="https://github.com/lukaskazmierczak/Python_Web_Dev">View code</a></div>
+      </div>
+    </div>
+    <button class="nav next" aria-label="Next repository">&#8250;</button>
+  </div>
+  <div class="dots"><button class="dot" aria-label="Show repository 1: Quantum Research"></button><button class="dot" aria-label="Show repository 2: Java"></button><button class="dot" aria-label="Show repository 3: 3D Models"></button><button class="dot" aria-label="Show repository 4: Interactive Web Development"></button><button class="dot" aria-label="Show repository 5: Python &amp; Web Development"></button><span class="count">1 / 5</span></div>
+  </div>
+
+  <h2>Connect</h2>
+  <p>
+    <a href="https://github.com/lukaskazmierczak">GitHub profile</a> &middot;
+    <a href="https://github.com/users/lukaskazmierczak/projects/2/views/6">Coding &amp; Research Journey (full portfolio)</a>
+  </p>
+
+  <footer class="muted">&copy; 2026 Lukas Kazmierczak</footer>
   <script>
   document.querySelectorAll('.flipbox').forEach(function (box) {
     var track = box.querySelector('.track');
@@ -336,90 +437,5 @@
     });
   })();
   </script>
-
-  <h2>Skills journey</h2>
-  <p class="muted">How much coursework and project work went into each skill, by school year, building toward quantum research. Darker = more. Hover over a square for details.</p>
-  <div class="heat-wrap">
-    <table class="heat">
-      <thead><tr><th></th><th scope="col">Gr 3–6</th><th scope="col">Gr 7</th><th scope="col">Gr 8</th><th scope="col">Gr 9</th><th scope="col">Gr 10</th><th scope="col">Gr 11</th></tr></thead>
-      <tbody>
-      <tr><th scope="row">Programming Foundations</th><td class="h1" title="Programming Foundations, Gr 3–6: Python fundamentals (end of 6th grade)"></td><td class="h3" title="Programming Foundations, Gr 7: Python, HTML/CSS and JavaScript courses"></td><td class="h2" title="Programming Foundations, Gr 8: JavaScript web courses"></td><td></td><td class="h4" title="Programming Foundations, Gr 10: AP Computer Science A and Java courses"></td><td></td></tr>
-      <tr><th scope="row">Probability &amp; Simulation</th><td></td><td class="h2" title="Probability &amp; Simulation, Gr 7: Fifty To Win, Coin Toss, Odds and Evens"></td><td class="h1" title="Probability &amp; Simulation, Gr 8: Fruit Zen"></td><td></td><td class="h2" title="Probability &amp; Simulation, Gr 10: Coin Toss &amp; Dice Simulations"></td><td></td></tr>
-      <tr><th scope="row">Algorithms &amp; Number Theory</th><td></td><td></td><td></td><td></td><td class="h3" title="Algorithms &amp; Number Theory, Gr 10: Sorting, recursion, 2D arrays, prime factorization, Hailstone"></td><td class="plan" title="Algorithms &amp; Number Theory, Gr 11: USACO Bronze, planned Jan 2027"></td></tr>
-      <tr><th scope="row">AI &amp; Machine Learning</th><td></td><td class="h2" title="AI &amp; Machine Learning, Gr 7: Game AI with JavaScript, machine learning with scikit-learn"></td><td></td><td></td><td></td><td></td></tr>
-      <tr><th scope="row">Engineering &amp; Hardware</th><td class="h1" title="Engineering &amp; Hardware, Gr 3–6: PC hardware (estimated)"></td><td></td><td></td><td class="h3" title="Engineering &amp; Hardware, Gr 9: Engineering design, CAD and digital fabrication"></td><td></td><td></td></tr>
-      <tr><th scope="row">Quantum Computing &amp; Research</th><td></td><td></td><td></td><td></td><td></td><td class="h4" title="Quantum Computing &amp; Research, Gr 11: Quantum computing course, QKD research, Steane code research"></td></tr>
-      <tr><th scope="row">Mentoring</th><td></td><td></td><td></td><td></td><td></td><td class="h1 plan" title="Mentoring, Gr 11: Youth coding camp mentor; Coding Club planned Jan 2027"></td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="legend">
-    Less <span class="sw h1"></span><span class="sw h2"></span><span class="sw h3"></span><span class="sw h4"></span> More &nbsp;&nbsp; <span class="sw plan"></span> Planned
-  </p>
-  <p><a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Full skills progression &rarr;</a></p>
-
-  <h2>Leadership &amp; Upcoming</h2>
-  <div class="lead">
-    <div class="project">
-      <span class="tag">Pi Academy &middot; Oct 2026 &ndash; present</span>
-      <h3>Youth Coding Camp Technical Mentor</h3>
-      <p>Volunteer mentor supporting young students at a coding camp; 12 volunteer hours so far.</p>
-    </div>
-    <div class="project">
-      <span class="tag">USA Computing Olympiad &middot; Jan 2027</span>
-      <h3>USACO Bronze <span class="pill plan">Planned</span></h3>
-      <p>Competing in the Bronze division: timed algorithm problems graded on correctness and on running within time limits.</p>
-    </div>
-    <div class="project">
-      <span class="tag">Starting Jan 2027</span>
-      <h3>Coding Club Mentor <span class="pill plan">Planned</span></h3>
-      <p>Mentoring fellow students in a coding club.</p>
-    </div>
-  </div>
-
-  <h2>Code</h2>
-  <div class="grid">
-    <div class="project">
-      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"><img src="https://img.shields.io/badge/Cirq-%232f3e8f.svg?style=for-the-badge" alt="Cirq"></div>
-      <h3>Quantum Research</h3>
-      <p>Team code for hybrid quantum key distribution (B92 and GHZ states) in Cirq, with noise models and a runnable Colab notebook.</p>
-      <a href="https://github.com/lukaskazmierczak/GHZ-Generator-Rodrigo-">View code</a>
-    </div>
-    <div class="project">
-      <div class="badges"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"></div>
-      <h3>Java</h3>
-      <p>AP Computer Science A assignments and CodeWizardsHQ Java projects.</p>
-      <a href="https://github.com/lukaskazmierczak/Java">View code</a>
-    </div>
-    <div class="project">
-      <div class="badges"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></div>
-      <h3>Interactive Web Development</h3>
-      <p>Browser games built with HTML, CSS, JavaScript and jQuery.</p>
-      <a href="https://github.com/lukaskazmierczak/Javascript_Interactive_Web">View code</a>
-    </div>
-    <div class="project">
-      <div class="badges"><img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"><img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></div>
-      <h3>Python &amp; Web Development</h3>
-      <p>Python games and programs from the CodeWizardsHQ Level I sequence.</p>
-      <a href="https://github.com/lukaskazmierczak/Python_Web_Dev">View code</a>
-    </div>
-    <div class="project side">
-      <img class="thumb board" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" alt="Skateboard CAD model rotating in Onshape">
-      <div class="body">
-        <div class="badges"><img src="https://img.shields.io/badge/onshape-%230074BE.svg?style=for-the-badge" alt="Onshape"><img src="https://img.shields.io/badge/3D%20Modeling-%235B6573.svg?style=for-the-badge" alt="3D Modeling"></div>
-        <h3>3D Models</h3>
-        <p>CAD models made in Onshape.</p>
-        <a href="https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model">View models</a>
-      </div>
-    </div>
-  </div>
-
-  <h2>Connect</h2>
-  <p>
-    <a href="https://github.com/lukaskazmierczak">GitHub profile</a> &middot;
-    <a href="https://github.com/users/lukaskazmierczak/projects/2/views/6">Coding &amp; Research Journey (full portfolio)</a>
-  </p>
-
-  <footer class="muted">&copy; 2026 Lukas Kazmierczak</footer>
 </body>
 </html>
