@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santa Search | Lukas Kazmierczak</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #111827; color: #e5e7eb; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow: hidden; }
+    .bar { height: 44px; display: flex; align-items: center; gap: 18px; padding: 0 16px; font-size: 14px; background: #0b1220; }
+    .bar a { color: #93c5fd; }
+    .bar .tip { color: #cbd5e1; }
+    .stage { position: absolute; top: 44px; left: 0; right: 0; bottom: 0; overflow: hidden; }
+    iframe { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; border: 0; transform-origin: 0 0; background: #000; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <a href="https://lukaskazmierczak.github.io/">&larr; Back to portfolio</a>
+    <span class="tip">Click Start, then move Santa with W A S D. Grab the present and dodge the goblins.</span>
+    <a href="https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/SantaSearch_Project">View code</a>
+  </div>
+  <div class="stage"><iframe id="game" src="game.html" title="Santa Search game"></iframe></div>
+  <script>
+    // Shrinks the full-size 1920 by 1080 game so it fits any window.
+    const stage = document.querySelector(".stage"), game = document.getElementById("game");
+    function fit() {
+      const s = Math.min(stage.clientWidth / 1920, stage.clientHeight / 1080);
+      const x = (stage.clientWidth - 1920 * s) / 2, y = (stage.clientHeight - 1080 * s) / 2;
+      game.style.transform = "translate(" + x + "px," + y + "px) scale(" + s + ")";
+    }
+    window.addEventListener("resize", fit); fit();
+    game.addEventListener("load", () => game.focus());
+  </script>
+</body>
+</html>
