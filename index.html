@@ -101,6 +101,8 @@
     @media (max-width: 700px) { .project.research .thumb.cert { width: 100%; max-width: 360px; } }
     .topics { margin: 4px 0 0; padding-left: 18px; font-size: 15px; }
     .topics li { margin: 3px 0; }
+    .sub { margin: 10px 0 0; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+    .meta-line { margin: 10px 0 0; font-size: 15px; }
   </style>
 </head>
 <body>
@@ -127,29 +129,36 @@
 
   <h2>Research</h2>
   <div class="project research">
+    <a href="images/fti-certificate.jpg"><img class="thumb cert" src="images/fti-certificate.jpg" alt="Certificate of completion from Frontier Technology Institute's summer 2026 quantum research program"></a>
+    <div class="body">
+      <span class="tag">Frontier Technology Institute (FTI) &middot; Summer 2026 &middot; 100 hours</span>
+      <h3>National High School Quantum Research Program</h3>
+      <p>Technical coursework, hands-on quantum programming labs, and mentored collaborative research, in collaboration with Columbia Engineering.</p>
+      <p class="sub">Curriculum highlights</p>
+      <ul class="topics">
+        <li>Quantum mechanics, qubit mathematics, measurement and entanglement</li>
+        <li>Quantum circuit design and simulation using Python and Cirq</li>
+        <li>Computational complexity and classical search algorithms</li>
+        <li>Quantum algorithms, including Grover's search and variational quantum eigensolvers (VQE)</li>
+        <li>Quantum hardware, superconducting circuits and noise modeling</li>
+        <li>Quantum cryptography, including BB84 and E91 protocols</li>
+        <li>Quantum networking and post-quantum cryptography</li>
+        <li>Scientific literature analysis, collaborative software development, scientific writing and research communication</li>
+      </ul>
+      <p class="meta-line"><strong>Applied research:</strong> Creation of Hybrid Quantum Key Distribution using GHZ State Generators and B92 (below)<br>
+      <strong>Technologies:</strong> Python, Cirq, GitHub, LaTeX</p>
+    </div>
+  </div>
+  <div class="project research">
     <img class="thumb primer" src="images/qkd-slides.gif" alt="Slides from the symposium presentation">
     <div class="body">
-      <span class="tag">Frontier Technology Institute (FTI) &middot; Jul &ndash; Aug 2026</span>
+      <span class="tag">Applied research &middot; FTI &middot; Jul &ndash; Aug 2026</span>
       <h3>Hybrid Quantum Key Distribution with GHZ States &amp; B92</h3>
-      <p>Part of FTI's five-week High School Quantum Research Program, in collaboration with Columbia Engineering. Built the B92 and hybrid protocols in Cirq; coauthored a 10-page paper and presented at the FTI symposium on Aug 7, 2026.</p>
+      <p>Built the B92 and hybrid protocols in Cirq with a four-student team; coauthored a 10-page paper and presented at the FTI symposium on Aug 7, 2026.</p>
       <a class="btn" href="https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb">Run demo</a>
       <a class="btn secondary" href="https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view">Read paper</a>
       <a class="btn secondary" href="https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view">Watch presentation</a>
       <a href="https://github.com/JK2240/GHZ-Generator-Rodrigo-">View code (shared repository)</a>
-    </div>
-  </div>
-  <div class="project research">
-    <a href="images/fti-certificate.jpg"><img class="thumb cert" src="images/fti-certificate.jpg" alt="Certificate of completion, Frontier Technology Institute 2026 High School Quantum Research Program"></a>
-    <div class="body">
-      <span class="tag">FTI &middot; Jun &ndash; Jul 2026</span>
-      <h3>Quantum Computing: Circuits, Algorithms, Hardware &amp; Cryptography</h3>
-      <p>60 hours of classes and labs in the same program, the training behind the research above:</p>
-      <ul class="topics">
-        <li><strong>Foundations of Quantum Computing:</strong> qubits, measurement, bases, ket notation, circuits, Cirq</li>
-        <li><strong>Quantum Algorithms &amp; Computational Complexity:</strong> search complexity, Grover's search, VQE, circuit mathematics</li>
-        <li><strong>Quantum Hardware &amp; Noise Modeling:</strong> hardware concepts, superconducting qubits, noise models</li>
-        <li><strong>Quantum Cryptography &amp; Cybersecurity:</strong> BB84, E91, entanglement, quantum networks, post-quantum cryptography</li>
-      </ul>
     </div>
   </div>
   <div class="project">
