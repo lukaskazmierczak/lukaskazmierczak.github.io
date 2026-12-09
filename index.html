@@ -81,6 +81,12 @@
     .h4 { background: rgba(47, 62, 143, 0.9) !important; }
     .legend { font-size: 13px; color: var(--muted); }
     .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: middle; margin: 0 2px; }
+    .found { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin-top: 16px; }
+    .found .project { margin: 0; }
+    .found .why { font-size: 14px; color: var(--muted); font-style: italic; margin: 0 0 10px; }
+    .found ul { list-style: none; padding: 0; margin: 0; }
+    .found li { padding: 7px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.35; }
+    .found li .meta { display: block; color: var(--muted); font-size: 12px; }
   </style>
 </head>
 <body>
@@ -123,6 +129,47 @@
     <h3>Quantum Error Correction: Steane Code</h3>
     <p>Studying how physical errors affect logical error rates in the Steane code.</p>
   </div>
+
+  <h2>Foundations for Research</h2>
+  <p class="muted">Coding projects that build the skills my quantum research relies on, grouped by skill. Every project runs in the browser.</p>
+  <div class="found">
+    <div class="project">
+      <h3>Probability &amp; Simulation</h3>
+      <p class="why">Modeling randomness and comparing results with what probability predicts, the approach behind analyzing quantum measurements.</p>
+      <ul>
+        <li><a href="run/coin-toss-dice.html">Coin Toss &amp; Dice Simulations</a><span class="meta">Java &middot; Nov &ndash; Dec 2025</span></li>
+        <li><a href="run/die-simulator.html">Die Simulator</a><span class="meta">Java &middot; Nov 2025</span></li>
+        <li><a href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Fruit Zen (slot machine)</a><span class="meta">JavaScript &middot; Aug 2023</span></li>
+        <li><a href="run/odds-and-evens.html">Odds and Evens</a><span class="meta">Python &middot; Jul 2022</span></li>
+        <li><a href="run/coin-toss-python.html">Coin Toss</a><span class="meta">Python &middot; Jul 2022</span></li>
+        <li><a href="run/fifty-to-win.html">Fifty To Win</a><span class="meta">Python &middot; Jul 2022</span></li>
+      </ul>
+    </div>
+    <div class="project">
+      <h3>Algorithms &amp; Number Theory</h3>
+      <p class="why">Step-by-step procedures, their efficiency, and the number theory behind the classical encryption that quantum key distribution aims to strengthen.</p>
+      <ul>
+        <li><a href="run/flood-fill.html">Recursive Flood Fill</a><span class="meta">Java &middot; Mar 2026</span></li>
+        <li><a href="run/magic-square.html">Magic Square Generator</a><span class="meta">Java &middot; Feb 2026</span></li>
+        <li><a href="run/insertion-sort.html">Insertion Sort</a><span class="meta">Java &middot; Feb 2026</span></li>
+        <li><a href="run/prime-factorization-gcd.html">Prime Factorization &amp; GCD</a><span class="meta">Java &middot; Oct 2025</span></li>
+        <li><a href="run/hailstone.html">Hailstone Sequence</a><span class="meta">Java &middot; Oct 2025</span></li>
+      </ul>
+    </div>
+    <div class="project">
+      <h3>General Foundations</h3>
+      <p class="why">Program design, object-oriented structure, and testing: the habits behind reliable research code.</p>
+      <ul>
+        <li><a href="run/spiralbug.html">SpiralBug</a><span class="meta">Java &middot; Mar 2026</span></li>
+        <li><a href="run/emoji-battle.html">Emoji Battle</a><span class="meta">Java &middot; Jul 2025</span></li>
+        <li><a href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Space Impact</a><span class="meta">JavaScript &middot; Oct 2023</span></li>
+        <li><a href="run/wizard-game.html">Wizard Game</a><span class="meta">Python &middot; Feb 2023</span></li>
+        <li><a href="run/movie-ratings.html">Movie Ratings</a><span class="meta">Python &middot; Jul 2022</span></li>
+        <li><a href="run/geometry-assistant.html">Geometry Assistant</a><span class="meta">Python &middot; Jul 2022</span></li>
+      </ul>
+    </div>
+  </div>
+  <p><a class="btn secondary" href="https://github.com/users/lukaskazmierczak/projects/2/views/6">See every project by skill group</a></p>
 
   <h2>Featured Coding Projects</h2>
   <p class="muted">Each project runs in the browser. Use the arrows to flip through.</p>
