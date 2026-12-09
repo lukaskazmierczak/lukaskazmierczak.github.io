@@ -342,7 +342,7 @@
     </div>
     <button class="nav next" aria-label="Next project">&#8250;</button>
   </div>
-  <div class="dots"><button class="dot" aria-label="Show project 1, SpiralBug"></button><button class="dot" aria-label="Show project 2, Fraction Class"></button><button class="dot" aria-label="Show project 3, Emoji Battle"></button><button class="dot" aria-label="Show project 4, Space Impact"></button><button class="dot" aria-label="Show project 5, Wizard Game"></button><button class="dot" aria-label="Show project 6, Santa Search"></button><button class="dot" aria-label="Show project 7, Movie Ratings"></button><button class="dot" aria-label="Show project 8, Geometry Assistant"></button></div>
+  <div class="dots"><button class="dot" aria-label="Show project 1, SpiralBug"></button><button class="dot" aria-label="Show project 2, Fraction Class"></button><button class="dot" aria-label="Show project 3, Emoji Battle"></button><button class="dot" aria-label="Show project 4, Space Impact"></button><button class="dot" aria-label="Show project 5, Wizard Game"></button><button class="dot" aria-label="Show project 6, Santa Search"></button><button class="dot" aria-label="Show project 7, Movie Ratings"></button><button class="dot" aria-label="Show project 8, Geometry Assistant"></button><span class="count">1 / 8</span></div>
   </div>
   </div>
   <p style="margin-top:24px"><a class="btn secondary" href="https://github.com/users/lukaskazmierczak/projects/2/views/6">See all my projects by skill</a></p>
@@ -456,7 +456,7 @@
     function update() {
       var i = current();
       dots.forEach(function (d, k) { d.classList.toggle('on', k === i); d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
-      count.textContent = (i + 1) + ' / ' + slides.length;
+      if (count) { count.textContent = (i + 1) + ' / ' + slides.length; }
       prev.disabled = i === 0;
       next.disabled = i === slides.length - 1;
     }
