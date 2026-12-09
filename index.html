@@ -81,12 +81,8 @@
     .h4 { background: rgba(47, 62, 143, 0.9) !important; }
     .legend { font-size: 13px; color: var(--muted); }
     .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: middle; margin: 0 2px; }
-    .found { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin-top: 16px; }
-    .found .project { margin: 0; }
-    .found .why { font-size: 14px; color: var(--muted); font-style: italic; margin: 0 0 10px; }
-    .found ul { list-style: none; padding: 0; margin: 0; }
-    .found li { padding: 7px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.35; }
-    .found li .meta { display: block; color: var(--muted); font-size: 12px; }
+    .group-title { font-size: 21px; margin: 34px 0 2px; }
+    .why { font-size: 14.5px; color: var(--muted); font-style: italic; margin: 0; }
   </style>
 </head>
 <body>
@@ -106,7 +102,7 @@
   <div class="stats">
     <div class="stat"><strong>650+</strong><span>hours of programming &amp; quantum computing</span></div>
     <div class="stat"><strong>100+</strong><span>coding projects completed</span></div>
-    <div class="stat"><strong>10</strong><span>featured projects you can run</span></div>
+    <div class="stat"><strong>17</strong><span>projects you can run</span></div>
     <div class="stat"><strong>1</strong><span>coauthored research paper</span></div>
     <div class="stat"><strong>5</strong><span>years coding (6th&ndash;11th grade)</span></div>
   </div>
@@ -131,142 +127,178 @@
   </div>
 
   <h2>Foundations for Research</h2>
-  <p class="muted">Coding projects that build the skills my quantum research relies on, grouped by skill. Every project runs in the browser.</p>
-  <div class="found">
-    <div class="project">
-      <h3>Probability &amp; Simulation</h3>
-      <p class="why">Modeling randomness and comparing results with what probability predicts, the approach behind analyzing quantum measurements.</p>
-      <ul>
-        <li><a href="run/coin-toss-dice.html">Coin Toss &amp; Dice Simulations</a><span class="meta">Java &middot; Nov &ndash; Dec 2025</span></li>
-        <li><a href="run/die-simulator.html">Die Simulator</a><span class="meta">Java &middot; Nov 2025</span></li>
-        <li><a href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Fruit Zen (slot machine)</a><span class="meta">JavaScript &middot; Aug 2023</span></li>
-        <li><a href="run/odds-and-evens.html">Odds and Evens</a><span class="meta">Python &middot; Jul 2022</span></li>
-        <li><a href="run/coin-toss-python.html">Coin Toss</a><span class="meta">Python &middot; Jul 2022</span></li>
-        <li><a href="run/fifty-to-win.html">Fifty To Win</a><span class="meta">Python &middot; Jul 2022</span></li>
-      </ul>
-    </div>
-    <div class="project">
-      <h3>Algorithms &amp; Number Theory</h3>
-      <p class="why">Step-by-step procedures, their efficiency, and the number theory behind the classical encryption that quantum key distribution aims to strengthen.</p>
-      <ul>
-        <li><a href="run/flood-fill.html">Recursive Flood Fill</a><span class="meta">Java &middot; Mar 2026</span></li>
-        <li><a href="run/magic-square.html">Magic Square Generator</a><span class="meta">Java &middot; Feb 2026</span></li>
-        <li><a href="run/insertion-sort.html">Insertion Sort</a><span class="meta">Java &middot; Feb 2026</span></li>
-        <li><a href="run/prime-factorization-gcd.html">Prime Factorization &amp; GCD</a><span class="meta">Java &middot; Oct 2025</span></li>
-        <li><a href="run/hailstone.html">Hailstone Sequence</a><span class="meta">Java &middot; Oct 2025</span></li>
-      </ul>
-    </div>
-    <div class="project">
-      <h3>General Foundations</h3>
-      <p class="why">Program design, object-oriented structure, and testing: the habits behind reliable research code.</p>
-      <ul>
-        <li><a href="run/spiralbug.html">SpiralBug</a><span class="meta">Java &middot; Mar 2026</span></li>
-        <li><a href="run/emoji-battle.html">Emoji Battle</a><span class="meta">Java &middot; Jul 2025</span></li>
-        <li><a href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Space Impact</a><span class="meta">JavaScript &middot; Oct 2023</span></li>
-        <li><a href="run/wizard-game.html">Wizard Game</a><span class="meta">Python &middot; Feb 2023</span></li>
-        <li><a href="run/movie-ratings.html">Movie Ratings</a><span class="meta">Python &middot; Jul 2022</span></li>
-        <li><a href="run/geometry-assistant.html">Geometry Assistant</a><span class="meta">Python &middot; Jul 2022</span></li>
-      </ul>
-    </div>
-  </div>
-  <p><a class="btn secondary" href="https://github.com/users/lukaskazmierczak/projects/2/views/6">See every project by skill group</a></p>
-
-  <h2>Featured Coding Projects</h2>
-  <p class="muted">Each project runs in the browser. Use the arrows to flip through.</p>
-  <div class="flip" aria-roledescription="carousel" aria-label="Featured coding projects">
+  <p class="muted">Coding projects that build the skills my quantum research relies on, grouped by skill. Every project runs in the browser; use the arrows to flip through.</p>
+  <h3 class="group-title">Probability &amp; Simulation</h3>
+  <p class="why">Modeling randomness and comparing results with what probability predicts, the approach behind analyzing quantum measurements.</p>
+  <div class="flipbox">
+  <div class="flip" aria-roledescription="carousel" aria-label="Probability &amp; Simulation projects">
     <button class="nav prev" aria-label="Previous project">&#8249;</button>
     <div class="track" tabindex="0">
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 10: SpiralBug">
-        <div class="media"><img class="thumb big tall" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral"></div>
-        <div class="info"><span class="tag">Java &middot; Mar 2026</span>
-      <h3>SpiralBug</h3>
-      <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance.</p>
-      <a class="btn" href="run/spiralbug.html">Watch</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 10: Recursive Flood Fill">
-        <div class="media"><img class="thumb big shot" src="images/java-flood-fill.png" alt="Sample output of the recursive flood fill"></div>
-        <div class="info"><span class="tag">Java &middot; Mar 2026</span>
-      <h3>Recursive Flood Fill</h3>
-      <p>No typing needed. Compare the Before and After grids to see the recursive fill.</p>
-      <a class="btn" href="run/flood-fill.html">Run demo</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 10: Magic Square Generator">
-        <div class="media"><img class="thumb big shot" src="images/java-magic-square.png" alt="Sample output of the Magic Square generator"></div>
-        <div class="info"><span class="tag">Java &middot; Feb 2026</span>
-      <h3>Magic Square Generator</h3>
-      <p>Type an odd number; every row, column and diagonal of the square adds up to the same total.</p>
-      <a class="btn" href="run/magic-square.html">Run demo</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 10: Insertion Sort">
-        <div class="media"><img class="thumb big shot" src="images/java-insertion-sort.png" alt="Sample output of the insertion sort"></div>
-        <div class="info"><span class="tag">Java &middot; Feb 2026</span>
-      <h3>Insertion Sort</h3>
-      <p>Sorts a list of words alphabetically, sliding each word left into place. No typing needed.</p>
-      <a class="btn" href="run/insertion-sort.html">Run demo</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 10: Coin Toss &amp; Dice Simulations">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 6: Coin Toss &amp; Dice Simulations">
         <div class="media"><img class="thumb big shot" src="images/java-rolling-dice.png" alt="Sample output of the dice simulation"></div>
         <div class="info"><span class="tag">Java &middot; Nov &ndash; Dec 2025</span>
       <h3>Coin Toss &amp; Dice Simulations</h3>
       <p>Simulates coin flips and dice rolls and tallies the results to show probability in action.</p>
       <a class="btn" href="run/coin-toss-dice.html">Run demo</a></div>
       </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="6 of 10: Prime Factorization &amp; GCD">
-        <div class="media"><img class="thumb big shot" src="images/java-prime-factorization.png" alt="Sample output of the prime factorization program"></div>
-        <div class="info"><span class="tag">Java &middot; Oct 2025</span>
-      <h3>Prime Factorization &amp; GCD</h3>
-      <p>Factors any whole number into primes and finds the GCD of two numbers, the math behind RSA encryption.</p>
-      <a class="btn" href="run/prime-factorization-gcd.html">Run demo</a></div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 6: Die Simulator">
+        <div class="media"><img class="thumb big shot" src="images/java-die-simulator.png" alt="Sample output of the die simulator"></div>
+        <div class="info"><span class="tag">Java &middot; Nov 2025</span>
+      <h3>Die Simulator</h3>
+      <p>A six-sided <code>Die</code> object rolls until it lands on 2 three times in a row, then counts the 2s. No typing needed.</p>
+      <a class="btn" href="run/die-simulator.html">Run demo</a></div>
       </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="7 of 10: Emoji Battle">
-        <div class="media"><img class="thumb big shot" src="images/java-emoji-battle.png" alt="Sample output of Emoji Battle"></div>
-        <div class="info"><span class="tag">Java &middot; Jul 2025</span>
-      <h3>Emoji Battle</h3>
-      <p>No typing needed. A wizard and a demon trade attacks over 3 rounds.</p>
-      <a class="btn" href="run/emoji-battle.html">Run demo</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="8 of 10: Space Impact">
-        <div class="media"><img class="thumb big" src="images/space-impact.png" alt="Space Impact screenshot"></div>
-        <div class="info"><span class="tag">JavaScript &middot; Oct 2023</span>
-      <h3>Space Impact</h3>
-      <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
-      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Run demo</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="9 of 10: Fruit Zen">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 6: Fruit Zen">
         <div class="media"><img class="thumb big" src="images/fruit-zen.png" alt="Fruit Zen screenshot"></div>
         <div class="info"><span class="tag">JavaScript &middot; Aug 2023</span>
       <h3>Fruit Zen</h3>
       <p>Slot-machine-style game with randomized fruit, sound effects and replay.</p>
       <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html">Run demo</a></div>
       </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="10 of 10: Wizard Game">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 6: Odds and Evens">
+        <div class="media"><img class="thumb big shot" src="images/python-odds-and-evens.png" alt="Sample output of Odds and Evens"></div>
+        <div class="info"><span class="tag">Python &middot; Jul 2022</span>
+      <h3>Odds and Evens</h3>
+      <p>Hand game against the computer. Because 1 to 5 has three odd numbers, the right call wins 3 times out of 5.</p>
+      <a class="btn" href="run/odds-and-evens.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 6: Coin Toss">
+        <div class="media"><img class="thumb big shot" src="images/python-coin-toss.png" alt="Sample output of Coin Toss"></div>
+        <div class="info"><span class="tag">Python &middot; Jul 2022</span>
+      <h3>Coin Toss</h3>
+      <p>Guess heads or tails to build a streak. Three in a row, a 1-in-8 chance, wins the grand prize.</p>
+      <a class="btn" href="run/coin-toss-python.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="6 of 6: Fifty To Win">
+        <div class="media"><img class="thumb big shot" src="images/python-fifty-to-win.png" alt="Sample output of Fifty To Win"></div>
+        <div class="info"><span class="tag">Python &middot; Jul 2022</span>
+      <h3>Fifty To Win</h3>
+      <p>Dice game where a roll scores only when its parity matches the round number. First to 50 wins.</p>
+      <a class="btn" href="run/fifty-to-win.html">Run demo</a></div>
+      </div>
+    </div>
+    <button class="nav next" aria-label="Next project">&#8250;</button>
+  </div>
+  <div class="dots"><button class="dot" aria-label="Show project 1: Coin Toss &amp; Dice Simulations"></button><button class="dot" aria-label="Show project 2: Die Simulator"></button><button class="dot" aria-label="Show project 3: Fruit Zen"></button><button class="dot" aria-label="Show project 4: Odds and Evens"></button><button class="dot" aria-label="Show project 5: Coin Toss"></button><button class="dot" aria-label="Show project 6: Fifty To Win"></button><span class="count">1 / 6</span></div>
+  </div>
+  <h3 class="group-title">Algorithms &amp; Number Theory</h3>
+  <p class="why">Step-by-step procedures, their efficiency, and the number theory behind the classical encryption that quantum key distribution aims to strengthen.</p>
+  <div class="flipbox">
+  <div class="flip" aria-roledescription="carousel" aria-label="Algorithms &amp; Number Theory projects">
+    <button class="nav prev" aria-label="Previous project">&#8249;</button>
+    <div class="track" tabindex="0">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Recursive Flood Fill">
+        <div class="media"><img class="thumb big shot" src="images/java-flood-fill.png" alt="Sample output of the recursive flood fill"></div>
+        <div class="info"><span class="tag">Java &middot; Mar 2026</span>
+      <h3>Recursive Flood Fill</h3>
+      <p>No typing needed. Compare the Before and After grids to see the recursive fill.</p>
+      <a class="btn" href="run/flood-fill.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Magic Square Generator">
+        <div class="media"><img class="thumb big shot" src="images/java-magic-square.png" alt="Sample output of the Magic Square generator"></div>
+        <div class="info"><span class="tag">Java &middot; Feb 2026</span>
+      <h3>Magic Square Generator</h3>
+      <p>Type an odd number; every row, column and diagonal of the square adds up to the same total.</p>
+      <a class="btn" href="run/magic-square.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Insertion Sort">
+        <div class="media"><img class="thumb big shot" src="images/java-insertion-sort.png" alt="Sample output of the insertion sort"></div>
+        <div class="info"><span class="tag">Java &middot; Feb 2026</span>
+      <h3>Insertion Sort</h3>
+      <p>Sorts a list of words alphabetically, sliding each word left into place. No typing needed.</p>
+      <a class="btn" href="run/insertion-sort.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Prime Factorization &amp; GCD">
+        <div class="media"><img class="thumb big shot" src="images/java-prime-factorization.png" alt="Sample output of the prime factorization program"></div>
+        <div class="info"><span class="tag">Java &middot; Oct 2025</span>
+      <h3>Prime Factorization &amp; GCD</h3>
+      <p>Factors any whole number into primes and finds the GCD of two numbers, the math behind RSA encryption.</p>
+      <a class="btn" href="run/prime-factorization-gcd.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Hailstone Sequence">
+        <div class="media"><img class="thumb big shot" src="images/java-hailstone.png" alt="Sample output of the hailstone sequence program"></div>
+        <div class="info"><span class="tag">Java &middot; Oct 2025</span>
+      <h3>Hailstone Sequence</h3>
+      <p>Follows the Collatz rule until the sequence reaches 1, testing an unproven conjecture. Type a starting number such as 27.</p>
+      <a class="btn" href="run/hailstone.html">Run demo</a></div>
+      </div>
+    </div>
+    <button class="nav next" aria-label="Next project">&#8250;</button>
+  </div>
+  <div class="dots"><button class="dot" aria-label="Show project 1: Recursive Flood Fill"></button><button class="dot" aria-label="Show project 2: Magic Square Generator"></button><button class="dot" aria-label="Show project 3: Insertion Sort"></button><button class="dot" aria-label="Show project 4: Prime Factorization &amp; GCD"></button><button class="dot" aria-label="Show project 5: Hailstone Sequence"></button><span class="count">1 / 5</span></div>
+  </div>
+  <h3 class="group-title">General Foundations</h3>
+  <p class="why">Program design, object-oriented structure, and testing: the habits behind reliable research code.</p>
+  <div class="flipbox">
+  <div class="flip" aria-roledescription="carousel" aria-label="General Foundations projects">
+    <button class="nav prev" aria-label="Previous project">&#8249;</button>
+    <div class="track" tabindex="0">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 6: SpiralBug">
+        <div class="media"><img class="thumb big tall" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" alt="SpiralBug moving in a spiral"></div>
+        <div class="info"><span class="tag">Java &middot; Mar 2026</span>
+      <h3>SpiralBug</h3>
+      <p>Custom GridWorld bug that moves in a growing spiral, built with inheritance.</p>
+      <a class="btn" href="run/spiralbug.html">Watch</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 6: Emoji Battle">
+        <div class="media"><img class="thumb big shot" src="images/java-emoji-battle.png" alt="Sample output of Emoji Battle"></div>
+        <div class="info"><span class="tag">Java &middot; Jul 2025</span>
+      <h3>Emoji Battle</h3>
+      <p>No typing needed. A wizard and a demon trade attacks over 3 rounds.</p>
+      <a class="btn" href="run/emoji-battle.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 6: Space Impact">
+        <div class="media"><img class="thumb big" src="images/space-impact.png" alt="Space Impact screenshot"></div>
+        <div class="info"><span class="tag">JavaScript &middot; Oct 2023</span>
+      <h3>Space Impact</h3>
+      <p>Arcade space shooter. Use &larr; &rarr; to move and Space to fire.</p>
+      <a class="btn" href="https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 6: Wizard Game">
         <div class="media"><img class="thumb big shot" src="images/python-wizard-game.png" alt="Sample output of the Wizard Game"></div>
         <div class="info"><span class="tag">Python &middot; Feb 2023</span>
       <h3>Wizard Game</h3>
       <p>Text adventure. Type move on, search, heal or quit; collect gold before your health runs out.</p>
       <a class="btn" href="run/wizard-game.html">Run demo</a></div>
       </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 6: Movie Ratings">
+        <div class="media"><img class="thumb big shot" src="images/python-movie-ratings.png" alt="Sample output of Movie Ratings"></div>
+        <div class="info"><span class="tag">Python &middot; Jul 2022</span>
+      <h3>Movie Ratings</h3>
+      <p>Keeps movies and ratings in a dictionary. Type a menu number to view, add, update or remove.</p>
+      <a class="btn" href="run/movie-ratings.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="6 of 6: Geometry Assistant">
+        <div class="media"><img class="thumb big shot" src="images/python-geometry-assistant.png" alt="Sample output of Geometry Assistant"></div>
+        <div class="info"><span class="tag">Python &middot; Jul 2022</span>
+      <h3>Geometry Assistant</h3>
+      <p>Circle, right-triangle and rectangle measurements, using exact pi and the Pythagorean theorem.</p>
+      <a class="btn" href="run/geometry-assistant.html">Run demo</a></div>
+      </div>
     </div>
     <button class="nav next" aria-label="Next project">&#8250;</button>
   </div>
-  <div class="dots"><button class="dot" aria-label="Show project 1: SpiralBug"></button><button class="dot" aria-label="Show project 2: Recursive Flood Fill"></button><button class="dot" aria-label="Show project 3: Magic Square Generator"></button><button class="dot" aria-label="Show project 4: Insertion Sort"></button><button class="dot" aria-label="Show project 5: Coin Toss &amp; Dice Simulations"></button><button class="dot" aria-label="Show project 6: Prime Factorization &amp; GCD"></button><button class="dot" aria-label="Show project 7: Emoji Battle"></button><button class="dot" aria-label="Show project 8: Space Impact"></button><button class="dot" aria-label="Show project 9: Fruit Zen"></button><button class="dot" aria-label="Show project 10: Wizard Game"></button><span class="count">1 / 10</span></div>
+  <div class="dots"><button class="dot" aria-label="Show project 1: SpiralBug"></button><button class="dot" aria-label="Show project 2: Emoji Battle"></button><button class="dot" aria-label="Show project 3: Space Impact"></button><button class="dot" aria-label="Show project 4: Wizard Game"></button><button class="dot" aria-label="Show project 5: Movie Ratings"></button><button class="dot" aria-label="Show project 6: Geometry Assistant"></button><span class="count">1 / 6</span></div>
+  </div>
+  <p style="margin-top:24px"><a class="btn secondary" href="https://github.com/users/lukaskazmierczak/projects/2/views/6">See every project by skill group</a></p>
   <script>
-  (function () {
-    var track = document.querySelector('.flip .track');
+  document.querySelectorAll('.flipbox').forEach(function (box) {
+    var track = box.querySelector('.track');
     var slides = track.querySelectorAll('.slide');
-    var dots = document.querySelectorAll('.dots .dot');
-    var count = document.querySelector('.dots .count');
+    var dots = box.querySelectorAll('.dots .dot');
+    var count = box.querySelector('.dots .count');
+    var prev = box.querySelector('.prev'), next = box.querySelector('.next');
     function current() { return Math.round(track.scrollLeft / track.clientWidth); }
     function go(i) { i = Math.max(0, Math.min(slides.length - 1, i)); track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' }); }
     function update() {
       var i = current();
       dots.forEach(function (d, k) { d.classList.toggle('on', k === i); d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
       count.textContent = (i + 1) + ' / ' + slides.length;
-      document.querySelector('.flip .prev').disabled = i === 0;
-      document.querySelector('.flip .next').disabled = i === slides.length - 1;
+      prev.disabled = i === 0;
+      next.disabled = i === slides.length - 1;
     }
-    document.querySelector('.flip .prev').addEventListener('click', function () { go(current() - 1); });
-    document.querySelector('.flip .next').addEventListener('click', function () { go(current() + 1); });
+    prev.addEventListener('click', function () { go(current() - 1); });
+    next.addEventListener('click', function () { go(current() + 1); });
     dots.forEach(function (d, k) { d.addEventListener('click', function () { go(k); }); });
     track.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
@@ -275,7 +307,7 @@
     track.addEventListener('scroll', function () { window.requestAnimationFrame(update); });
     window.addEventListener('resize', update);
     update();
-  })();
+  });
   </script>
 
   <h2>Skills journey</h2>
