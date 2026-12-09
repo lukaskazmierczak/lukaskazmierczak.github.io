@@ -97,6 +97,8 @@
     .lead { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin-top: 16px; }
     .lead .project { margin: 0; }
     .slide .badges { margin: 2px 0 8px; }
+    .project.research .thumb.cert { flex: 0 0 200px; width: 200px; aspect-ratio: auto; height: auto; object-fit: contain; margin: 0; background: #fff; }
+    @media (max-width: 700px) { .project.research .thumb.cert { width: 100%; max-width: 360px; } }
   </style>
 </head>
 <body>
@@ -134,11 +136,13 @@
       <a href="https://github.com/JK2240/GHZ-Generator-Rodrigo-">View code (shared repository)</a>
     </div>
   </div>
-  <div class="project">
-    <span class="tag">Frontier Tech Institute &middot; Jun &ndash; Jul 2026</span>
-    <h3>Quantum Computing: Circuits, Algorithms, Hardware &amp; Cryptography</h3>
-    <p>60-hour course in qubits and circuits, quantum algorithms (Grover's search, VQE), hardware and noise, and quantum cryptography (BB84, E91): the training behind the research above.</p>
-    <a class="btn secondary" href="https://drive.google.com/file/d/1uCrp_z72UKZWdJtXK8f3ryOgt336CRAM/view">View certificate</a>
+  <div class="project research">
+    <a href="images/fti-certificate.jpg"><img class="thumb cert" src="images/fti-certificate.jpg" alt="Certificate of completion, Frontier Technology Institute 2026 High School Quantum Research Program"></a>
+    <div class="body">
+      <span class="tag">Frontier Tech Institute &middot; Jun &ndash; Jul 2026</span>
+      <h3>Quantum Computing: Circuits, Algorithms, Hardware &amp; Cryptography</h3>
+      <p>60-hour course in qubits and circuits, quantum algorithms (Grover's search, VQE), hardware and noise, and quantum cryptography (BB84, E91): the training behind the research above.</p>
+    </div>
   </div>
   <div class="project">
     <span class="tag">AP Research &middot; Aug 2026 &ndash; present</span>
@@ -301,7 +305,7 @@
       <tr><th scope="row">AI &amp; Machine Learning</th><td></td><td class="h2" title="AI &amp; Machine Learning, Gr 7: Game AI with JavaScript, machine learning with scikit-learn"></td><td></td><td></td><td></td><td></td></tr>
       <tr><th scope="row">Engineering &amp; Hardware</th><td class="h1" title="Engineering &amp; Hardware, Gr 3–6: PC hardware (estimated)"></td><td></td><td></td><td class="h3" title="Engineering &amp; Hardware, Gr 9: Engineering design, CAD and digital fabrication"></td><td></td><td></td></tr>
       <tr><th scope="row">Quantum Computing &amp; Research</th><td></td><td></td><td></td><td></td><td></td><td class="h4" title="Quantum Computing &amp; Research, Gr 11: Quantum computing course, QKD research, Steane code research"></td></tr>
-      <tr><th scope="row">Mentoring</th><td></td><td></td><td></td><td></td><td></td><td class="h1 plan" title="Mentoring, Gr 11: Youth coding camp mentor; Coding Club planned Jan 2027"></td></tr>
+      <tr><th scope="row">Mentoring &amp; Leadership</th><td></td><td></td><td></td><td></td><td></td><td class="plan" title="Mentoring &amp; Leadership, Gr 11: youth coding camp mentor (Dec 2026) and Coding Club founder (Jan 2027), both planned"></td></tr>
       </tbody>
     </table>
   </div>
@@ -310,22 +314,22 @@
   </p>
   <p><a href="https://github.com/users/lukaskazmierczak/projects/2/views/5">Full skills progression &rarr;</a></p>
 
-  <h2>Leadership &amp; Upcoming</h2>
+  <h2>Upcoming</h2>
   <div class="lead">
     <div class="project">
-      <span class="tag">Pi Academy &middot; Oct 2026 &ndash; present</span>
+      <span class="tag">Pi Academy &middot; Dec 2026</span>
       <h3>Youth Coding Camp Technical Mentor</h3>
-      <p>Volunteer mentor supporting young students at a coding camp; 12 volunteer hours so far.</p>
+      <p>Volunteer technical mentor at a youth coding camp covering Raspberry Pi, robotics, web design and drone coding.</p>
     </div>
     <div class="project">
       <span class="tag">USA Computing Olympiad &middot; Jan 2027</span>
-      <h3>USACO Bronze <span class="pill plan">Planned</span></h3>
+      <h3>USACO Bronze</h3>
       <p>Competing in the Bronze division: timed algorithm problems graded on correctness and on running within time limits.</p>
     </div>
     <div class="project">
-      <span class="tag">Forest Hills Central High School &middot; Starting Jan 2027</span>
-      <h3>Coding Club Mentor <span class="pill plan">Planned</span></h3>
-      <p>Mentoring fellow students in the school coding club.</p>
+      <span class="tag">Forest Hills Central High School &middot; Jan 2027</span>
+      <h3>Coding Club Founder</h3>
+      <p>Founding a coding club for fellow students.</p>
     </div>
   </div>
 
