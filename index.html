@@ -196,43 +196,11 @@
   <h2>Coding Foundations for Research</h2>
   <p class="muted">These are the coding projects that built the skills I use in my quantum research. Pick a skill area, then use the arrows to flip through. Every project runs in your browser.</p>
   <div class="tabs" role="tablist" aria-label="Research foundations">
-    <button class="tab" role="tab" id="tab-prob" aria-controls="panel-prob" aria-selected="true">Probability &amp; Simulation <span class="n">3</span></button>
-    <button class="tab" role="tab" id="tab-alg" aria-controls="panel-alg" aria-selected="false" tabindex="-1">Algorithms &amp; Number Theory <span class="n">5</span></button>
+    <button class="tab" role="tab" id="tab-alg" aria-controls="panel-alg" aria-selected="true">Algorithms &amp; Number Theory <span class="n">5</span></button>
+    <button class="tab" role="tab" id="tab-prob" aria-controls="panel-prob" aria-selected="false" tabindex="-1">Probability &amp; Simulation <span class="n">3</span></button>
     <button class="tab" role="tab" id="tab-gen" aria-controls="panel-gen" aria-selected="false" tabindex="-1">Coding Foundations <span class="n">8</span></button>
   </div>
-  <div class="panel" role="tabpanel" id="panel-prob" aria-labelledby="tab-prob">
-  <div class="flipbox">
-  <div class="flip" aria-roledescription="carousel" aria-label="Probability &amp; Simulation projects">
-    <button class="nav prev" aria-label="Previous project">&#8249;</button>
-    <div class="track" tabindex="0">
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3, Coin Toss &amp; Dice Simulations">
-        <div class="media"><img class="thumb big shot" src="images/java-rolling-dice.png" alt="Sample output of the dice simulation"></div>
-        <div class="info"><span class="tag">Java &middot; Nov &ndash; Dec 2025</span>
-      <h3>Coin Toss &amp; Dice Simulations</h3>
-      <p>I simulated dice rolls, coin flips, and a die rolled until it lands on 2 three times in a row, then counted the results. Type how many dice, rolls or flips.</p>
-      <a class="btn" href="run/coin-toss-dice.html">Run demo</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3, Fruit Zen">
-        <div class="media"><img class="thumb big" src="images/fruit-zen.png" alt="Fruit Zen screenshot"></div>
-        <div class="info"><span class="tag">JavaScript &middot; Aug 2023</span>
-      <h3>Fruit Zen</h3>
-      <p>A slot machine game I made. The fruit spins until you hit Stop, and three matching fruit wins. Type a username, then click Stop.</p>
-      <a class="btn" href="run/fruit-zen.html">Run demo</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3, Python Probability Games">
-        <div class="media"><img class="thumb big shot" src="images/python-odds-and-evens.png" alt="Sample output of Odds and Evens"></div>
-        <div class="info"><span class="tag">Python &middot; Jul 2022</span>
-      <h3>Python Probability Games</h3>
-      <p>Three games I made with random numbers, Odds and Evens, Coin Toss and Fifty To Win. Each one has a probability twist. Type your answers in the console.</p>
-      <a class="btn" href="run/probability-games.html">Run demo</a></div>
-      </div>
-    </div>
-    <button class="nav next" aria-label="Next project">&#8250;</button>
-  </div>
-  <div class="dots"><button class="dot" aria-label="Show project 1, Coin Toss &amp; Dice Simulations"></button><button class="dot" aria-label="Show project 2, Fruit Zen"></button><button class="dot" aria-label="Show project 3, Python Probability Games"></button><span class="count">1 / 3</span></div>
-  </div>
-  </div>
-  <div class="panel" role="tabpanel" id="panel-alg" aria-labelledby="tab-alg" hidden>
+  <div class="panel" role="tabpanel" id="panel-alg" aria-labelledby="tab-alg">
   <div class="flipbox">
   <div class="flip" aria-roledescription="carousel" aria-label="Algorithms &amp; Number Theory projects">
     <button class="nav prev" aria-label="Previous project">&#8249;</button>
@@ -276,6 +244,38 @@
     <button class="nav next" aria-label="Next project">&#8250;</button>
   </div>
   <div class="dots"><button class="dot" aria-label="Show project 1, Recursive Flood Fill"></button><button class="dot" aria-label="Show project 2, Magic Square Generator"></button><button class="dot" aria-label="Show project 3, Insertion Sort"></button><button class="dot" aria-label="Show project 4, Number Theory"></button><button class="dot" aria-label="Show project 5, Hailstone Sequence"></button><span class="count">1 / 5</span></div>
+  </div>
+  </div>
+  <div class="panel" role="tabpanel" id="panel-prob" aria-labelledby="tab-prob" hidden>
+  <div class="flipbox">
+  <div class="flip" aria-roledescription="carousel" aria-label="Probability &amp; Simulation projects">
+    <button class="nav prev" aria-label="Previous project">&#8249;</button>
+    <div class="track" tabindex="0">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3, Coin Toss &amp; Dice Simulations">
+        <div class="media"><img class="thumb big shot" src="images/java-rolling-dice.png" alt="Sample output of the dice simulation"></div>
+        <div class="info"><span class="tag">Java &middot; Nov &ndash; Dec 2025</span>
+      <h3>Coin Toss &amp; Dice Simulations</h3>
+      <p>I simulated dice rolls, coin flips, and a die rolled until it lands on 2 three times in a row, then counted the results. Type how many dice, rolls or flips.</p>
+      <a class="btn" href="run/coin-toss-dice.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3, Fruit Zen">
+        <div class="media"><img class="thumb big" src="images/fruit-zen.png" alt="Fruit Zen screenshot"></div>
+        <div class="info"><span class="tag">JavaScript &middot; Aug 2023</span>
+      <h3>Fruit Zen</h3>
+      <p>A slot machine game I made. The fruit spins until you hit Stop, and three matching fruit wins. Type a username, then click Stop.</p>
+      <a class="btn" href="run/fruit-zen.html">Run demo</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3, Python Probability Games">
+        <div class="media"><img class="thumb big shot" src="images/python-odds-and-evens.png" alt="Sample output of Odds and Evens"></div>
+        <div class="info"><span class="tag">Python &middot; Jul 2022</span>
+      <h3>Python Probability Games</h3>
+      <p>Three games I made with random numbers, Odds and Evens, Coin Toss and Fifty To Win. Each one has a probability twist. Type your answers in the console.</p>
+      <a class="btn" href="run/probability-games.html">Run demo</a></div>
+      </div>
+    </div>
+    <button class="nav next" aria-label="Next project">&#8250;</button>
+  </div>
+  <div class="dots"><button class="dot" aria-label="Show project 1, Coin Toss &amp; Dice Simulations"></button><button class="dot" aria-label="Show project 2, Fruit Zen"></button><button class="dot" aria-label="Show project 3, Python Probability Games"></button><span class="count">1 / 3</span></div>
   </div>
   </div>
   <div class="panel" role="tabpanel" id="panel-gen" aria-labelledby="tab-gen" hidden>
